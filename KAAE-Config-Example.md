@@ -1,4 +1,6 @@
 #### KAAE Example Config
+KaaE configuration is still in development!<br>
+Current settings can be configured/restored on each execution in ```/opt/kibana/installedPlugins/kaae/kaae.json```
 
 ```json
 {
