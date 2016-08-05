@@ -6,5 +6,5 @@
 
 ---
 
-Data Series are awesome, but who's Watching them 24/7/365? Introducing KaaE, the Kibana Watcher
+Data Series are awesome, but who's Watching them 24/7/365?<br>Introducing KaaE, the Kibana Watcher
 
