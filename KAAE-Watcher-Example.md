@@ -1,11 +1,10 @@
 ### KAAE WATCHER EXAMPLE:
 
-<pre>
+```json
 {
   "_index": "watcher",
   "_type": "watch",
   "_id": "new",
-  "_score": 1,
   "_source": {
     "trigger": {
       "schedule": {
@@ -49,4 +48,4 @@
     }
   }
 }
-</pre>
+```
