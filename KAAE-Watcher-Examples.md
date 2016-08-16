@@ -1,4 +1,4 @@
-### KAAE WATCHER EXAMPLE:
+### KAAE HIT WATCHER EXAMPLE:
 
 ```json
 {
@@ -51,7 +51,7 @@
 ```
 
 
-### KAAE AGGS WATCHER
+### KAAE AGGS WATCHER EXAMPLE:
 ```json
 {
   "_index": "watcher",
