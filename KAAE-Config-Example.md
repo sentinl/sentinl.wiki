@@ -1,6 +1,5 @@
 #### KAAE Example Config
-KaaE configuration is still in development!<br>
-Current settings can be configured/restored on each execution in ```/opt/kibana/installedPlugins/kaae/kaae.json```
+Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
 
 ```json
 {
@@ -11,7 +10,7 @@ Current settings can be configured/restored on each execution in ```/opt/kibana/
     "alarm_index":	"watcher_alarms"
   },
   "kaae": {
-    	"history": 	10
+    	"history": 	20
   },
   "settings" : {
 	"email" : {
