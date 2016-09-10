@@ -1,5 +1,6 @@
 [KaaE Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
+* [KAAE Installation](https://github.com/elasticfence/kaae/wiki/KAAE-Installation)
 * [KAAE Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
 * [KAAE Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Anatomy)
 * [KAAE Watcher Example](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Examples)
