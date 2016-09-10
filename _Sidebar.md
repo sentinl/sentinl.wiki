@@ -1,4 +1,4 @@
-* [HOME](https://github.com/elasticfence/kaae/wiki)
+[KaaE Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
 * [KAAE Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
 * [KAAE Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Anatomy)
