@@ -1,0 +1,48 @@
+### Watcher Actions
+Currently supported __"actions"__ for KaaE watchers:
+
+   * Elasticsearch Index 
+```json
+  "elastic" : {
+	   "priority" : "DEBUG",
+	   "message" : "Avg {{payload.aggregations.avg.value}} measurements in 5 minutes"
+	   }
+```
+   * Console 
+```json
+   "console" : {
+	  "priority" : "DEBUG",
+	  "message" : "Average {{payload.aggregations.avg.value}}"
+	  }
+```
+   * Email/SMTP 
+```json
+"email" : {
+	"to" : "root@localhost",
+	   "from" : "kaae@localhost",
+	   "subject" : "Alarm Title",
+	   "priority" : "high",
+	   "body" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
+	   "stateless" : false
+	   }
+```
+   * webHook
+```json
+   "webhook" : {
+	   "method" : "POST", 
+	   "host" : "remote.server", 
+	   "port" : 9200, 
+	   "path": ":/{{payload.watcher_id}", 
+	   "body" : "{{payload.watcher_id}}:{{payload.hits.total}}" 
+	  }
+```
+   * Slack 
+```json
+  "slack" : {
+	   "channel": '#<channel>',
+	   "message" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
+	   "stateless" : false
+	  }
+```
+
+<img src="http://i.imgur.com/abOO76s.png"> 
