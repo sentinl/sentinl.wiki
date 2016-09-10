@@ -1,7 +1,7 @@
 ## Query Aggregations Watcher for Nagios NRDP
 In this example we'll configure a Kaae _(or Elastic)_ Watcher to stream statuses to an extermal **Nagios NRDP** endpoint.
 
-### 1. Query Request
+#### 1. Query Request
 
 Let's run an aggregation query in Sense to find low MOS groups in the last 5 minutes interval:
 
@@ -73,7 +73,7 @@ GET _search
 ```
 
 
-### 2. Query Response
+#### 2. Query Response
 
 The response should look similar to this example - let's analyze the data structure:
 
@@ -136,7 +136,7 @@ The response should look similar to this example - let's analyze the data struct
 }
 ```
 
-### 3. Watcher Query
+#### 3. Watcher Query
 
 Next let's use Sense to create a custom Watcher based on the query and its response, using ```mustache``` syntax to loop trough the aggregation ```buckets``` and extracting grouped results in an XML structure accepted by Nagios:
 
