@@ -1,5 +1,5 @@
-# Query Aggregations Watcher for Nagios NRDP
-In this example we'll configure a Kaae _(or Elastic)_ Watcher to stream statuses to a **Nagios NRDP** endpoint.
+## Query Aggregations Watcher for Nagios NRDP
+In this example we'll configure a Kaae _(or Elastic)_ Watcher to stream statuses to an extermal **Nagios NRDP** endpoint.
 
 ### 1. Query
 
