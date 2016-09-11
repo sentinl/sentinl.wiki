@@ -10,4 +10,5 @@
 * [KAAE Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
 
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
+* [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
 
