@@ -9,6 +9,7 @@
 - [x] Dynamic reload of watchers on add/edit _(Kaae core)_
 - [x] User configuration for action preferences _(email server, slack hooks, etc)_
 - [x] Implement Reporting action for Screenshot delivery _(email)_
+
 - [ ] Extend Spy plugin & Editor with more action types, options
 - [ ] Improve Alert list with filtering, sorting and more _(angular helpers welcome!)_
 - [ ] Major Code & Style cleanup _(angular helpers welcome!)_
