@@ -52,7 +52,7 @@ Delivery Message to #Slack channel
 	  }
 ```
 #### Report
-Take a Snapshot and send it via Email/SMTP
+Take a website Snapshot and send it via Email/SMTP
 * Requires email settings in ```/etc/kaae.json```
 * Requires Pageres/PhantomJS: ```npm install --save pageres```
 ```json
