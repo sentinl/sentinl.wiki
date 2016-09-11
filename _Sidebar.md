@@ -9,5 +9,5 @@
    * [KAAE Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
 * [KAAE Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
 
-[F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
+* [F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
 
