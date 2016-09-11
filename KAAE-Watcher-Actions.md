@@ -51,8 +51,8 @@ Delivery Message to #Slack channel
 	   "stateless" : false
 	  }
 ```
-#### Report
-Take a website Snapshot and send it via Email/SMTP
+#### Report *(BETA)*
+Take a website Snapshot using PhantomJS and send it via Email/SMTP
 * Requires email settings in ```/etc/kaae.json```
 * Requires Pageres/PhantomJS: ```npm install -g pageres```
 ```json
