@@ -46,7 +46,7 @@ Delivery Message to #Slack channel
 * Requires action settings in ```/etc/kaae.json``` 
 ```json
   "slack" : {
-	   "channel": '#channel',
+	   "channel": "#channel",
 	   "message" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
 	   "stateless" : false
 	  }
