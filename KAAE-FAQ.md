@@ -11,7 +11,10 @@ KaaE is fully functional but still under heavy development and is provided as-is
 ---
 
 ##### Q: Is KaaE a Watcher clone?
-KaaE is not a Watcher clone per-se, but it shares configuration style and aspects with Watcher to ease the pain of users migrating between the two solutions and could potentially be used to manage Elastic Watcher alerts too.
+KaaE is a Kibana application and its core scheduler runs within the Kibana server and is controlled with a dedicated UI, while Elastic Watcher is a head-less, Elasticsearch plugin and runs inside of Elasticsearch _(and requires a commercial license to function past trial)_
+
+KaaE is not a Watcher clone per-se, but it does share configuration style with Elastic Watcher to ease the pain of users migrating between the two solutions and could potentially be used to manage Elastic Watcher alerts. 
+
 
 ---
 
