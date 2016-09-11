@@ -63,13 +63,13 @@ Take a website Snapshot using PhantomJS and send it via Email/SMTP
 	"priority" : "high",
 	"body" : "Series Report {{ payload._id}}: {{payload.hits.total}}",
 	"snapshot" : {
-		"res" : "1280x900",
+		"res" : "1280,900",
 		"url" : "http://127.0.0.1/app/kibana#/dashboard/Alerts",
 		"path" : "/tmp/",
 		"params" : {
 			"username" : "username",
 			"password" : "password",
-			"delay" : 15,
+			"delay" : 5000,
 			"crop" : false
 		}
 	},
