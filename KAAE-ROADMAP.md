@@ -1,4 +1,4 @@
-##### DONE (updated live)
+##### DONE/TESTING
 
 - [x] Background watcher load/execution skeleton  _(Kaae core)_
 - [x] Kibana plugin to extend SPY and generate Watchers  _(Kibana plugin)_
