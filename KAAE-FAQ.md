@@ -6,7 +6,7 @@ KaaE stands for **K**ibana **A**lert **A**pp for **E**lasticsearch
 ---
 
 ##### Q: Is KaaE a finished product?
-KaaE is fully functional but still under heavy development and is provided as-is. Use at your own risk!
+KaaE is fully functional but still under heavy development and is provided as-is.<br>Use at your own risk!
 
 ---
 
