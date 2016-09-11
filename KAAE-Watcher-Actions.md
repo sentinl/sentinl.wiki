@@ -1,21 +1,25 @@
 ### Watcher Actions
 Currently supported __"actions"__ for KaaE watchers:
 
-   * Elasticsearch Index 
+#### Elasticsearch Index 
+Store Query results and message to Elasticsearch index
 ```json
   "elastic" : {
 	   "priority" : "DEBUG",
 	   "message" : "Avg {{payload.aggregations.avg.value}} measurements in 5 minutes"
 	   }
 ```
-   * Console 
+#### Console
+Output Query results and message to Console
 ```json
    "console" : {
 	  "priority" : "DEBUG",
 	  "message" : "Average {{payload.aggregations.avg.value}}"
 	  }
 ```
-   * Email/SMTP 
+#### Email/SMTP 
+Send Query results and message via Email/SMTP
+* Requires action settings in ```/etc/kaae.json```
 ```json
 "email" : {
 	"to" : "root@localhost",
@@ -26,7 +30,8 @@ Currently supported __"actions"__ for KaaE watchers:
 	   "stateless" : false
 	   }
 ```
-   * webHook
+#### webHook
+Deliver message to remote web API
 ```json
    "webhook" : {
 	   "method" : "POST", 
@@ -36,7 +41,9 @@ Currently supported __"actions"__ for KaaE watchers:
 	   "body" : "{{payload.watcher_id}}:{{payload.hits.total}}" 
 	  }
 ```
-   * Slack 
+#### Slack
+Delivery Message to #Slack channel
+* Requires action settings in ```/etc/kaae.json``` 
 ```json
   "slack" : {
 	   "channel": '#<channel>',
@@ -44,5 +51,27 @@ Currently supported __"actions"__ for KaaE watchers:
 	   "stateless" : false
 	  }
 ```
-
-<img src="http://i.imgur.com/abOO76s.png"> 
+#### Report
+Take a Snapshot and send it via Email/SMTP
+* Requires email settings in ```/etc/kaae.json```
+```json
+   "report" : {
+	"to" : "root@localhost",
+	"from" : "kaae@localhost",
+	"subject" : "Report Title",
+	"priority" : "high",
+	"body" : "Series Report {{ payload._id}}: {{payload.hits.total}}",
+	"snapshot" : {
+		"res" : "1280x900",
+		"url" : "http://127.0.0.1/app/kibana#/dashboard/Alerts",
+		"path" : "/tmp/",
+		"params" : {
+			"username" : "username",
+			"password" : "password",
+			"delay" : 15,
+			"crop" : false
+		}
+	},
+	"stateless" : false
+        }
+```
