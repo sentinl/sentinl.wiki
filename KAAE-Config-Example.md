@@ -25,7 +25,11 @@ Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
 	   "hook":	"https://hooks.slack.com/services/<token>", 
 	   "channel":	"#kaae",
 	   "active": 	false
-	}
+	},
+        "report" : {
+         "tmp_path" : "/tmp/",
+         "active": 	false
+        }
   }
 }
 
