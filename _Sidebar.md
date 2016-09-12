@@ -1,14 +1,15 @@
 [KaaE Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
-* [KAAE Installation](https://github.com/elasticfence/kaae/wiki/KAAE-Installation)
-* [KAAE Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
-* [KAAE Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Anatomy)
-* [KAAE Watcher Example](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Examples)
-* [KAAE Report Example](https://github.com/elasticfence/kaae/wiki/KAAE-Report-Example)
-* [KAAE Watcher Actions](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Actions)
-   * [KAAE Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
-   * [KAAE Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
+* [ Installation](https://github.com/elasticfence/kaae/wiki/KAAE-Installation)
+* [ Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
+* [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Anatomy)
+* [ Watcher Example](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Examples)
+* [ Report Example](https://github.com/elasticfence/kaae/wiki/KAAE-Report-Example)
+* [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Actions)
+
+* [KAAE Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
 * [KAAE Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
+* [ Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
 
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
 * [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
