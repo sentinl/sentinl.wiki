@@ -26,10 +26,10 @@ Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
 	   "channel":	"#kaae",
 	   "active": 	false
 	},
-        "report" : {
-         "tmp_path" : "/tmp/",
-         "active": 	false
-        }
+	"report" : {
+	   "tmp_path" : "/tmp/",
+	   "active": 	false
+	}
   }
 }
 
