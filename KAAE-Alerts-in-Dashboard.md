@@ -2,8 +2,10 @@
 Once KaaE is installed, download and import [this file](https://github.com/elasticfence/kaae/releases/download/snapshot/kaae_kibana4_dasbboard.json) in Kibana 4 
 
 [ ```settings``` -> ```objects``` -> ```import``` ]
+
 <img src="http://i.imgur.com/wgQnKms.png" />
 
+##### KaaE Alerts Example
 <img src="http://i.imgur.com/rIsCVgN.png" />
 
 
