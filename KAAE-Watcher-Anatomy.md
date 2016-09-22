@@ -9,6 +9,8 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
   * Condition
     * Script
   * Transform
+    * Script
+    * Search
   * Action
     * Actions
    
@@ -41,7 +43,11 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
         "script": "payload.hits.total > 100"
       }
     },
-    "transform": {},
+    "transform": {
+      "script": {
+        "script": "payload.hits.total += 100"
+      }
+    },
     "actions": {
       "email_admin": {
         "throttle_period": "15m",
