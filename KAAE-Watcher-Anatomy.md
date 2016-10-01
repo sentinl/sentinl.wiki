@@ -10,7 +10,6 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
     * Script
   * Transform
     * Script
-    * Search
   * Action
     * Actions
    
