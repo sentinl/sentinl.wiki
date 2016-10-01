@@ -51,6 +51,87 @@
 ```
 
 
+### KAAE TRANSFORM EXAMPLE:
+```
+{
+  "_index": "watcher",
+  "_type": "watch",
+  "_id": "95th",
+  "_score": 1,
+  "_source": {
+    "trigger": {
+      "schedule": {
+        "later": "every 5 minutes"
+      }
+    },
+    "input": {
+      "search": {
+        "request": {
+          "indices": [
+            "<access-{now/d}>",
+            "<access-{now/d-1d}>"
+          ],
+          "body": {
+            "size": 0,
+            "query": {
+              "filtered": {
+                "query": {
+                  "query_string": {
+                    "analyze_wildcard": true,
+                    "query": "*"
+                  }
+                },
+                "filter": {
+                  "range": {
+                    "@timestamp": {
+                      "from": "now-5m"
+                    }
+                  }
+                }
+              }
+            },
+            "aggs": {
+              "response_time_outlier": {
+                "percentiles": {
+                  "field": "response_time",
+                  "percents": [
+                    95
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "condition": {
+      "script": {
+        "script": "payload.aggregations.response_time_outlier.values['95.0'] > 200"
+      }
+    },
+    "transform": {
+      "script": {
+        "script": "payload.myvar = payload.aggregations.response_time_outlier.values['95.0']"
+      }
+    },
+    "actions": {
+      "email_admin": {
+        "throttle_period": "15m",
+        "email": {
+          "to": "username@mycompany.com",
+          "from": "kaae@mycompany.com",
+          "subject": "KAAE ALARM {{ payload._id }}",
+          "priority": "high",
+          "body": "Series Alarm {{ payload._id}}: {{ payload.myvar }}"
+        }
+      }
+    }
+  }
+}
+```
+
+
+<!--
 ### KAAE AGGS WATCHER EXAMPLE:
 ```json
 {
@@ -153,3 +234,5 @@
   }
 }
 ```
+
+-->
