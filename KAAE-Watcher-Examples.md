@@ -52,7 +52,7 @@
 
 
 ### KAAE TRANSFORM EXAMPLE:
-```
+```json
 {
   "_index": "watcher",
   "_type": "watch",
