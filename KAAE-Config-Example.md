@@ -10,7 +10,8 @@ Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
     "alarm_index":	"watcher_alarms"
   },
   "kaae": {
-    	"history": 	20
+    	"history": 	20,
+     	"results":    	50
   },
   "settings" : {
 	"email" : {
