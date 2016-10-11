@@ -14,7 +14,7 @@
     "input": {
       "search": {
         "request": {
-          "indices": [
+          "index": [
             "<mos-{now/d}>",
             "<mos-{now/d-1d}>"
           ],
@@ -67,7 +67,7 @@
     "input": {
       "search": {
         "request": {
-          "indices": [
+          "index": [
             "<access-{now/d}>",
             "<access-{now/d-1d}>"
           ],
