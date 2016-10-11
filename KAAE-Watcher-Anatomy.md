@@ -29,7 +29,7 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
     "input": {
       "search": {
         "request": {
-          "indices": [
+          "index": [
             "<mos-{now/d}>",
             "<mos-{now/d-1d}>"
           ],
