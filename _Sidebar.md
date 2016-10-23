@@ -10,6 +10,7 @@
 * [KAAE Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
 * [KAAE Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
 * [ Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
+* [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/KAAE-Tutorial)
 
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
 * [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
