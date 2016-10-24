@@ -28,3 +28,8 @@ KaaE uses the ```emailjs``` npm module to ship out emails. The module requires a
 
 ---
 
+##### Q: Reports are not being generated - Why?
+KaaE uses the ```node-horseman``` npm module to control ```PhantomJS``` at the core of this feature. The module requires ```PhantomJS``` being pre-installed on the system running KaaE and Reports.
+
+---
+
