@@ -22,3 +22,9 @@ KaaE is not a Watcher clone per-se, but it does share concepts and configuration
 KaaE is Open-Source and anyone can tremendously help the project by contributing code, testing, hunting bugs and extending documentation. Non technical user? Help us by spreading the word about our solutions.
 
 ---
+
+##### Q: Emails are not being sent - Why?
+KaaE uses the ```emailjs``` npm module to ship out emails. The module requires a correct message formed, so make sure your configuration includes a valid FROM and TO as well as proper authentication method for your mail relay.
+
+---
+
