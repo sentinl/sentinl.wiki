@@ -24,7 +24,7 @@ KaaE is Open-Source and anyone can tremendously help the project by contributing
 ---
 
 ##### Q: Emails are not being sent - Why?
-KaaE uses the ```emailjs``` npm module to ship out emails. The module requires a correct message formed, so make sure your configuration includes a valid FROM and TO as well as proper authentication method for your mail relay.
+KaaE uses the ```emailjs``` npm module to ship out emails. The module requires a correct message formed, so make sure your configuration includes a valid FROM and TO as well as proper authentication method for your mail relay. For full documentation please refer to the [project documentation](https://github.com/eleith/emailjs)
 
 ---
 
