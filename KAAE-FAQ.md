@@ -20,7 +20,7 @@ KaaE is not a Watcher clone per-se, but it does share concepts and configuration
 ---
 
 ##### Q: How can I help?
-KaaE is Open-Source and anyone can tremendously help the project by contributing code, testing, hunting bugs and extending documentation. Non technical user? Help us by spreading the word about our solutions.
+KaaE is Open-Source and anyone can tremendously help the project by contributing code, testing, hunting bugs and extending documentation. Non technical user? Help us by spreading the word about our solutions with a blog post, tweet or by sharing your experience using it.
 
 ---
 ### Technical
