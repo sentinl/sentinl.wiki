@@ -1,5 +1,6 @@
 ## Frequently Asked Questions
 
+### Project
 ##### Q: What does **KaaE** mean?
 KaaE stands for **K**ibana **A**lert **A**pp for **E**lasticsearch
 
@@ -22,6 +23,7 @@ KaaE is not a Watcher clone per-se, but it does share concepts and configuration
 KaaE is Open-Source and anyone can tremendously help the project by contributing code, testing, hunting bugs and extending documentation. Non technical user? Help us by spreading the word about our solutions.
 
 ---
+### Technical
 
 ##### Q: Emails are not being sent - Why?
 KaaE uses the ```emailjs``` npm module to ship out emails. The module requires a correct message formed, so make sure your configuration includes a valid FROM and TO as well as proper authentication method for your mail relay. In case of doubts, please refer to the [project documentation](https://github.com/eleith/emailjs)
@@ -33,3 +35,7 @@ KaaE uses the ```node-horseman``` npm module to control ```PhantomJS``` at the c
 
 ---
 
+##### Q: Can I disable a watcher without deleting it?
+Sure! Just set watcher parameter ```_source.disable: true``` and KaaE will bypass it entirely.
+
+---
