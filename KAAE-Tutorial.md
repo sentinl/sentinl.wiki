@@ -95,38 +95,13 @@ curl -XPUT http://127.0.0.1:9200/watcher/watch/mos -d'
       "script" : "payload.aggregations.avg.value < 3"
     }
   },
-  "transform" : {
-    "search" : {
-      "request" : {
-        "indices" : [ "<mos-{now/d}>", "<mos-{now/d-1d}>"  ],
-        "body" : {
-          "query" : {
-            "filtered" : {
-              "query": {
-		"query_string": {
-		  "query": "mos:*",
-		  "analyze_wildcard": true
-		}
-	      },
-              "filter" : { "range" : { "@timestamp" : { "from" : "now-5m"  } } }
-            }
-          },
-           "aggs": {
-		"avg": {
-		  "avg": {
-		    "field": "mos"
-		  }
-		}
-	  }
-        }
-      }
-    }
-  },
+  "transform" : {},
   "actions" : {
     "email_admin" : {
     "throttle_period" : "15m",
     "email" : {
       "to" : "mos@qxip.net",
+      "from" : "kaae@qxip.net",
       "subject" : "Low MOS Detected: {{payload.aggregations.avg.value}} ",
       "priority" : "high",
       "body" : "Low MOS Detected:\n {{payload.aggregations.avg.value}} average with {{payload.aggregations.count.value}} measurements in 5 minutes"
