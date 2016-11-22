@@ -14,7 +14,7 @@ _WARNING: This guide is a work-in-progress and should not be used in production!
 ### Setup
 Before starting, download and install the latest dev version of the plugin:
 ```
-git clone https://github.com/chenryn/kaae
+git clone https://github.com/sirensolutions/kaae
 cd kaae && npm install && npm run package
 /opt/kibana/bin/kibana plugin --install kaae -u file://`pwd`/kaae-latest.tar.gz
 ```
@@ -61,7 +61,7 @@ The basic example will use simple parameters:
 curl -XPUT http://127.0.0.1:9200/watcher/watch/mos -d'
 {
   "trigger": {
-    "schedule" : { "later" : "every 60 seconds"  }
+    "schedule" : { "later" : "every 1 minute"  }
   },
   "input" : {
     "search" : {
