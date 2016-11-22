@@ -66,7 +66,7 @@ curl -XPUT http://127.0.0.1:9200/watcher/watch/mos -d'
   "input" : {
     "search" : {
       "request" : {
-        "index" : [ "<mos-{now/d}>", "<mos-{now/d-1d}>"  ],
+        "indices" : [ "<mos-{now/d}>", "<mos-{now/d-1d}>"  ],
         "body" : {
           "query" : {
             "filtered" : {
