@@ -43,7 +43,7 @@ Deliver message to remote web API
 ```
 #### webHook via Proxy
 Deliver message to remote API via Proxy - Telegram example:
-```
+```json
  "webhook": {
           "method": "POST",
           "host": "remote.proxy",
