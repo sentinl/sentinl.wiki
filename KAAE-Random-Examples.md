@@ -224,11 +224,9 @@ PUT _watcher/watch/low_mos
     }
   },
   "condition": {
-    "compare": {
-      "ctx.payload.hits.total": {
-        "gte": 1
-      }
-    }
+     "script": {
+        "script": "payload.hits.total > 1"
+     }
   },
   "actions" : {
   "my_webhook" : {  
