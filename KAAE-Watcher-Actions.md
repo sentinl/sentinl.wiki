@@ -41,6 +41,21 @@ Deliver message to remote web API
 	   "body" : "{{payload.watcher_id}}:{{payload.hits.total}}" 
 	  }
 ```
+#### webHook via Proxy
+Deliver message to remote API via Proxy - Telegram example:
+```
+ "webhook": {
+          "method": "POST",
+          "host": "remote.proxy",
+          "port": "3128",
+          "path": "https://api.telegram.org/bot{botId}/sendMessage",
+          "body": "chat_id={chatId}&text=Count+total+hits:%20{{payload.hits.total}}",
+          "headers": {
+            "Content-Type": "application/x-www-form-urlencoded"
+          }
+        }
+```
+
 #### Slack
 Delivery Message to #Slack channel
 * Requires action settings in ```/etc/kaae.json``` 
