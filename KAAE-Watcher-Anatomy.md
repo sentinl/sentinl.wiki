@@ -4,6 +4,7 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
 ### Watcher Structure
 * Trigger
     * Schedule
+       * Later: [accepted formats](https://bunkat.github.io/later/parsers.html#text)
   * Input
     * Search
   * Condition
