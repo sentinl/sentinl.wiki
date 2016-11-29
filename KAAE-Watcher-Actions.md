@@ -17,7 +17,7 @@ Output Query results and message to Console
 	  "message" : "Average {{payload.aggregations.avg.value}}"
 	  }
 ```
-#### Email/SMTP 
+#### Email 
 Send Query results and message via Email/SMTP
 * Requires action settings in ```/etc/kaae.json```
 ```json
@@ -30,6 +30,22 @@ Send Query results and message via Email/SMTP
 	   "stateless" : false
 	   }
 ```
+
+#### Email HTML
+Send Query results and message via Email/SMTP using HTML body
+* Requires action settings in ```/etc/kaae.json```
+```json
+"email" : {
+	   "to" : "root@localhost",
+	   "from" : "kaae@localhost",
+	   "subject" : "Alarm Title",
+	   "priority" : "high",
+	   "body" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
+           "html" : "<p>Series Alarm {{ payload._id}}: {{payload.hits.total}}</p>",
+	   "stateless" : false
+	   }
+```
+
 #### webHook
 Deliver message to remote web API
 ```json
