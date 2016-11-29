@@ -41,7 +41,7 @@ Send Query results and message via Email/SMTP using HTML body
 	   "subject" : "Alarm Title",
 	   "priority" : "high",
 	   "body" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
-           "html" : "<p>Series Alarm {{ payload._id}}: {{payload.hits.total}}</p>",
+	   "html" : "<p>Series Alarm {{ payload._id}}: {{payload.hits.total}}</p>",
 	   "stateless" : false
 	   }
 ```
