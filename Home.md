@@ -1,7 +1,6 @@
 <img src="https://camo.githubusercontent.com/44ce03256400f1c096ab8e96a22e43508001939b/687474703a2f2f692e696d6775722e636f6d2f7334544b7062462e706e67" width="300"/>
 
-# Kibana Alert App for Elasticsearch <img src="https://camo.githubusercontent.com/15f26c4f603cac9bf415c841a8a60077f6db5102/687474703a2f2f696d6775722e636f6d2f654c446f4f4b592e706e67">
-
+# Kibi/Kibana Alert & Reporting App
 > Watching your data, 24/7/365.<br>Introducing Sentinl, the Kibi/Kibana Watcher
 
 ---
