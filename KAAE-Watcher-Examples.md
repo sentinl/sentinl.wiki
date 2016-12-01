@@ -1,6 +1,6 @@
 
 
-### HIT WATCHER EXAMPLE:
+### SENTINL: HIT WATCHER EXAMPLE:
 
 ```json
 {
@@ -35,7 +35,8 @@
         "throttle_period": "15m",
         "email": {
           "to": "alarm@localhost",
-          "subject": "KaaE Alarm",
+          "from": "sentinl@localhost",
+          "subject": "SENTINL Alarm",
           "priority": "high",
           "body": "Found {{payload.hits.total}} Events"
         }
@@ -43,8 +44,8 @@
       "slack_admin": {
         "throttle_period": "15m",
         "slack": {
-          "channel": "#kaae",
-          "message": "KaaE Alert! Found {{payload.hits.total}} Events"
+          "channel": "#kibi",
+          "message": "SENTINL Alert! Found {{payload.hits.total}} Events"
         }
       }
     }
@@ -53,7 +54,7 @@
 ```
 
 
-### TRANSFORM EXAMPLE:
+### SENTINL: TRANSFORM EXAMPLE:
 ```json
 {
   "_index": "watcher",
@@ -121,8 +122,8 @@
         "throttle_period": "15m",
         "email": {
           "to": "username@mycompany.com",
-          "from": "kaae@mycompany.com",
-          "subject": "KAAE ALARM {{ payload._id }}",
+          "from": "sentinl@mycompany.com",
+          "subject": "SENTINL ALARM {{ payload._id }}",
           "priority": "high",
           "body": "Series Alarm {{ payload._id}}: {{ payload.myvar }}"
         }
@@ -132,7 +133,7 @@
 }
 ```
 
-### INSERT BACK TO ELASTIC BULK __(via NGINX or Direct)__
+### SENTINL: INSERT BACK TO ELASTIC BULK __(via NGINX or Direct)__
 ```json
 {
  "_index": "watcher",
@@ -206,7 +207,7 @@
 
 
 <!--
-### KAAE AGGS WATCHER EXAMPLE:
+### SENTINL: AGGS WATCHER EXAMPLE:
 ```json
 {
   "_index": "watcher",
