@@ -1,5 +1,5 @@
 ## Query Aggregations Watcher for Nagios NRDP
-In this example we'll configure a Kaae _(or Elastic)_ Watcher to stream statuses to an extermal **Nagios NRDP** endpoint.
+In this example we'll configure a SENTINL _(or Elastic)_ Watcher to stream statuses to an extermal **Nagios NRDP** endpoint.
 
 #### 1. Query Request
 
@@ -138,7 +138,7 @@ The response should look similar to this example - let's analyze the data struct
 
 #### 3. Watcher Query
 
-Next let's use Sense to create a custom Watcher based on the query and its response, using ```mustache``` syntax to loop trough the aggregation ```buckets``` and extracting grouped results in an XML structure accepted by Nagios:
+Next let's use Sense to create a custom SENTINL Watcher based on the query and its response, using ```mustache``` syntax to loop trough the aggregation ```buckets``` and extracting grouped results in an XML structure accepted by Nagios:
 
 ```json
 PUT _watcher/watch/low_mos
@@ -259,5 +259,3 @@ PUT _watcher/watch/low_mos
 #### Mustache Playground
 A simple playground simulating the above response and output is available here: http://jsfiddle.net/Lyfoq6yw/
 
-### BONUS POINTS
-The above watcher is 100% compatible with Elasticsearch Watcher ;)
