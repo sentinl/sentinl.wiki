@@ -6,9 +6,9 @@
 
 ---
 
-**KaaE** extends Kibana with Alerting and Reporting functionality to monitor, notify and report on data series changes using standard queries, programmable validators and a variety of configurable actions - Think of it as a free an independent ["Watcher"](https://www.elastic.co/guide/en/watcher/current/introduction.html) and ["Reporting"](https://www.elastic.co/products/reporting) alternative.
+**SENTINL** extends *Kibana* with **Alerting** and **Reporting** functionality to monitor, notify and report on data series changes using standard queries, programmable validators and a variety of configurable actions - Think of it as a free an independent ["Watcher"](https://www.elastic.co/guide/en/watcher/current/introduction.html) and ["Reporting"](https://www.elastic.co/products/reporting) alternative.
 
-**KaaE** is also designed to simplify the process of creating and managing alerts and reports in Kibana via its integrated App and Spy integration, while retaining baseline logic and configuration style compatibility with the Elastic counterparts.
+**SENTINL** is also designed to simplify the process of creating and managing alerts and reports in Kibana via its integrated  App and Spy integration, while retaining baseline *logic and configuration style compatibility* with the Elastic counterparts.
 
 <img src="http://i.imgur.com/Pj1usin.gif" />
 
