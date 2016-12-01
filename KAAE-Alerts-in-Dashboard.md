@@ -1,5 +1,5 @@
 ### The Lazy Way
-- download and import [this file](https://github.com/elasticfence/kaae/releases/download/snapshot/kaae_kibana4_dasbboard.json) in Kibana  
+- download and import [this file](https://github.com/elasticfence/kaae/releases/download/snapshot/kaae_kibana4_dasbboard.json) in Kibi/Kibana  
 - [ ```settings``` -> ```objects``` -> ```import``` ]
 <img src="http://i.imgur.com/wgQnKms.png" />
 
@@ -11,7 +11,7 @@
 
 ## Manual 
 
-In order to display **KaaE** alarms in Kibana:
+In order to display **SENTINL** alarms in Kibi/Kibana:
 
 - Switch to ```Discover``` tab
 - Create and Save a search table for ```watcher_alarms-*``` with any desired column
