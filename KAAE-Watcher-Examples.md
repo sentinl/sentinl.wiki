@@ -1,3 +1,5 @@
+
+
 ### KAAE HIT WATCHER EXAMPLE:
 
 ```json
@@ -127,6 +129,78 @@
       }
     }
   }
+}
+```
+
+### KAAE INSERT BACK TO ELASTIC __(via NGINX)__
+```json
+{
+ "_index": "watcher",
+ "_type": "watch",
+ "_id": "surprise",
+ "_score": 1,
+ "_source": {
+   "trigger": {
+     "schedule": {
+       "later": "every 50 seconds"
+     }
+   },
+   "input": {
+     "search": {
+       "request": {
+         "index": "my-requests-*",
+         "body": {
+           "query": {
+             "filtered": {
+               "query": {
+                 "query_string": {
+                   "query": "*",
+                   "analyze_wildcard": true
+                 }
+               },
+               "filter": {
+                 "range": {
+                   "@timestamp": {
+                     "from": "now-5m"
+                   }
+                 }
+               }
+             }
+           },
+           "size": 0,
+           "aggs": {
+             "metrics": {
+               "terms": {
+                 "field": "first_url_part"
+               }
+             }
+           }
+         }
+       }
+     }
+   },
+   "condition": {
+     "script": {
+       "script": "payload.hits.total > 1"
+     }
+   },
+   "transform": {},
+   "actions": {
+     "ES_bulk_request": {
+       "throttle_period": "1m",
+       "webhook": {
+         "method": "POST",
+         "host": "elasticsearch.foo.bar",
+         "port": 80,
+         "path": ":/_bulk",
+         "body": "{{#payload.aggregations.metrics.buckets}}{\"index\":{\"_index\":\"aggregated_requests\", \"_type\":\"data\"}}\n{\"url\":\"{{key}}\", \"count\":\"{{doc_count}}\", \"execution_time\":\"tbd\"}\n{{/payload.aggregations.metrics.buckets}}",
+         "headers": {
+           "Content-Type": "text/plain; charset=ISO-8859-1"
+         }
+       }
+     }
+   }
+ }
 }
 ```
 
