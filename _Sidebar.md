@@ -1,6 +1,6 @@
 [SENTINL Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
-* [ Installation](https://github.com/elasticfence/kaae/wiki/KAAE-Installation)
+* [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
 * [ Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Anatomy)
 * [ Watcher Example](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Examples)
