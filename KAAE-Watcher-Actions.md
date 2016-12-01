@@ -1,22 +1,6 @@
-### Watcher Actions
-Currently supported __"actions"__ for KaaE watchers:
+### SENTINL Watcher Actions
+Currently supported __"actions"__ for SENTINL watchers:
 
-#### Elasticsearch Index 
-Store Query results and message to Elasticsearch index
-```json
-  "elastic" : {
-	   "priority" : "DEBUG",
-	   "message" : "Avg {{payload.aggregations.avg.value}} measurements in 5 minutes"
-	   }
-```
-#### Console
-Output Query results and message to Console
-```json
-   "console" : {
-	  "priority" : "DEBUG",
-	  "message" : "Average {{payload.aggregations.avg.value}}"
-	  }
-```
 #### Email 
 Send Query results and message via Email/SMTP
 * Requires action settings in ```/etc/kaae.json```
@@ -106,4 +90,21 @@ Take a website Snapshot using PhantomJS and send it via Email/SMTP
 	},
 	"stateless" : false
         }
+```
+
+#### Elasticsearch Index 
+Store Query results and message to Elasticsearch index
+```json
+  "elastic" : {
+	   "priority" : "DEBUG",
+	   "message" : "Avg {{payload.aggregations.avg.value}} measurements in 5 minutes"
+	   }
+```
+#### Console
+Output Query results and message to Console
+```json
+   "console" : {
+	  "priority" : "DEBUG",
+	  "message" : "Average {{payload.aggregations.avg.value}}"
+	  }
 ```
