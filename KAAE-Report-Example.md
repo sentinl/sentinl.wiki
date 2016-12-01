@@ -1,5 +1,5 @@
-# KaaE Reports
-KaaE watchers can generate snapshots of Kibana _(or any other website)_ and deliver them on your schedule using the report action.
+# SENTINL Reports
+SENTINL watchers can generate snapshots of Kibi, Kibana _(or any other website)_ and deliver them on your schedule using the dedicated ```report``` action, powered by PhantomJS.
 
 So your Boss wants to see some charts each Monday? No problem!
 
@@ -20,10 +20,10 @@ So your Boss wants to see some charts each Monday? No problem!
       "report_admin": {
         "report": {
           "to": "reports@localhost",
-          "from": "kaae@localhost",
-          "subject": "KaaE Report",
+          "from": "sentinl@localhost",
+          "subject": "SENTINL Report",
           "priority": "high",
-          "body": "Sample KaaE Screenshot Report",
+          "body": "Sample SENTINL Screenshot Report",
           "snapshot": {
             "res": "1280x900",
             "url": "http://www.google.com",
@@ -43,9 +43,9 @@ So your Boss wants to see some charts each Monday? No problem!
 #### Requirements
 Report actions requires:
 
-* KaaE 0.0.8+
-* PhantomJS installed on the Kibana host, ie: ```npm install phantomjs-prebuilt -g```
-* A valid email address configured in ```/etc/kaae.json```. An example for gmail:
+* SENTINL 4.5+
+* PhantomJS installed on the Kibi/Kibana host, ie: ```npm install phantomjs-prebuilt -g```
+* A valid email address configured in ```/etc/sentinl.json```. An example for gmail:
 ```json
 "email" : {
 	   "user":	"someaccount@gmail.com",
