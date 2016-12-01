@@ -1,4 +1,4 @@
-[KaaE Wiki](https://github.com/elasticfence/kaae/wiki)
+[SENTINL Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
 * [ Installation](https://github.com/elasticfence/kaae/wiki/KAAE-Installation)
 * [ Config Example](https://github.com/elasticfence/kaae/wiki/KAAE-Config-Example)
