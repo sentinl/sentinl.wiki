@@ -5,7 +5,7 @@
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Anatomy)
 * [ Watcher Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Report-Example)
-* [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Actions)
+* [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Actions)
 
 * [ SENTINL Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
