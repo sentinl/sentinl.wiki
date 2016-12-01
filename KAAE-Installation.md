@@ -1,4 +1,4 @@
-## KaaE Installation
+## SentiNL Installation
 
 ### Requirements
 * Kibana 4.5+
