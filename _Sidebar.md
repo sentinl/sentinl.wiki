@@ -7,8 +7,8 @@
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/KAAE-Report-Example)
 * [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Actions)
 
-* [KAAE Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
-* [KAAE Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
+* [ SENTINL Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/KAAE-Alerts-in-Dashboard)
+* [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/KAAE-SPY-Plugin)
 * [ Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
 * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/KAAE-Tutorial)
 
