@@ -3,7 +3,7 @@
 * [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
 * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Anatomy)
-* [ Watcher Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
+* [ Watcher Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Report-Example)
 * [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Actions)
 
