@@ -9,7 +9,7 @@
 
 * [ SENTINL Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/SENTINL-Alerts-in-Dashboard)
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/SENTINL-SPY-Plugin)
-* [ Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
+* [ Other Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
 * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/KAAE-Tutorial)
 
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
