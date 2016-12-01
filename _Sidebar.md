@@ -12,6 +12,6 @@
 * [ Other Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Random-Examples)
 * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/KAAE-Tutorial)
 
-* [F.A.Q.](https://github.com/elasticfence/kaae/wiki/KAAE-FAQ)
+* [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
 * [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
 
