@@ -1,5 +1,5 @@
 ## Watcher Anatomy
-KaaE watchers are modeled after Elasticsearch watchers and share the same configuration structure: 
+SENTINL watchers are modeled after Elasticsearch watchers and share the same configuration structure: 
 
 ### Watcher Structure
 * Trigger
@@ -53,7 +53,7 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
         "throttle_period": "15m",
         "email": {
           "to": "alarm@localhost",
-          "subject": "KaaE Alarm",
+          "subject": "SENTINL Alarm",
           "priority": "high",
           "body": "Found {{payload.hits.total}} Events"
         }
@@ -61,8 +61,8 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
       "slack_admin": {
         "throttle_period": "15m",
         "slack": {
-          "channel": "#kaae",
-          "message": "KaaE Alert! Found {{payload.hits.total}} Events"
+          "channel": "#kibi",
+          "message": "SENTINL Alert! Found {{payload.hits.total}} Events"
         }
       }
     }
@@ -70,5 +70,5 @@ KaaE watchers are modeled after Elasticsearch watchers and share the same config
 }
 ```
 
-[More Examples](https://github.com/elasticfence/kaae/wiki/KAAE-Watcher-Examples)
+[More Examples](https://github.com/sirensolutions/sentinl/wiki/KAAE-Watcher-Examples)
 
