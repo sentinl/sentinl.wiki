@@ -1,6 +1,6 @@
 
 
-### KAAE HIT WATCHER EXAMPLE:
+### HIT WATCHER EXAMPLE:
 
 ```json
 {
@@ -53,7 +53,7 @@
 ```
 
 
-### KAAE TRANSFORM EXAMPLE:
+### TRANSFORM EXAMPLE:
 ```json
 {
   "_index": "watcher",
@@ -132,7 +132,7 @@
 }
 ```
 
-### KAAE INSERT BACK TO ELASTIC __(via NGINX)__
+### INSERT BACK TO ELASTIC BULK __(via NGINX or Direct)__
 ```json
 {
  "_index": "watcher",
