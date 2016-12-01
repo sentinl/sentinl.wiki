@@ -1,5 +1,5 @@
-#### KAAE Example Config
-Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
+#### SENTINL Example Config
+Custom SENTINL settings can be stored and loaded from: ```/etc/sentinl.json```
 
 ```json
 {
@@ -22,9 +22,9 @@ Custom KaaE settings can be stored and loaded from: ```/etc/kaae.json```
 	   "active":	false
 	},
 	"slack" : {
-	   "username":	"KAAE",
+	   "username":	"SENTINL",
 	   "hook":	"https://hooks.slack.com/services/<token>", 
-	   "channel":	"#kaae",
+	   "channel":	"#kibi",
 	   "active": 	false
 	},
 	"report" : {
