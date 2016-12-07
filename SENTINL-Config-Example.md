@@ -21,21 +21,14 @@ Custom SENTINL settings can be stored and loaded from: ```/etc/sentinl.json```
       "ssl":	true,
       "active":	false
     },
-    "email_html" : {
-	    "user":	"username",
-	    "password":	"password",
-	    "host":	"smtp.server.com",
-	    "ssl":	true,
-	    "active":	false
-    },
-  	"slack" : {
-	    "username":	"username",
+  "slack" : {
+      "username":	"username",
       "hook":	"https://hooks.slack.com/services/<token>",
-	    "channel":	"#channel",
-	    "active": 	false
+      "channel":	"#channel",
+      "active": 	false
   	},
     "webhook" : {
-	    "method": "POST",
+      "method": "POST",
       "host": "host",
       "port": 9200,
       "path": ":/{{payload.watcher_id}",
