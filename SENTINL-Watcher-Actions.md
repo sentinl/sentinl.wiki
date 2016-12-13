@@ -19,7 +19,7 @@ Send Query results and message via Email/SMTP
 Send Query results and message via Email/SMTP using HTML body
 * Requires action settings in ```/etc/kaae.json```
 ```json
-"email" : {
+"email_html" : {
 	   "to" : "root@localhost",
 	   "from" : "kaae@localhost",
 	   "subject" : "Alarm Title",
