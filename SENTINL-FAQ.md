@@ -39,3 +39,8 @@ SENTINL uses the ```node-horseman``` npm module to control ```PhantomJS``` at th
 Sure! Just set watcher parameter ```_source.disable: true``` and SENTINL will bypass it entirely.
 
 ---
+
+##### Q: How can I avoid odd string encoding in mustache templates?
+When a string is carrying "invisible" encoding, you can pass it to mustache with triple brackets, ie: ```{{{key}}}``` to use the string unsanitized _(use with caution!)_
+
+---
