@@ -1,3 +1,4 @@
+<!--
 #### SENTINL Example Config
 Custom SENTINL settings can be stored and loaded from: ```/etc/sentinl.json```
 
@@ -48,8 +49,12 @@ Custom SENTINL settings can be stored and loaded from: ```/etc/sentinl.json```
 
 ```
 
+-->
+
 ### SENTINL Configuration: yaml
-Sentinl is configured via parameters in the main Kibi _(or kibana)_ yaml file.
+Sentinl is configured via parameters in the main Kibi _(or kibana)_ yaml file
+
+#### Example
 
 ```yaml
 sentinl:
