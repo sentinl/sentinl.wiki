@@ -45,16 +45,7 @@ Report actions requires:
 
 * SENTINL 4.5+
 * PhantomJS installed on the Kibi/Kibana host, ie: ```npm install phantomjs-prebuilt -g```
-* A valid email address configured in ```/etc/sentinl.json```. An example for gmail:
-```json
-"email" : {
-	   "user":	"someaccount@gmail.com",
-	   "password":	"somepass",
-	   "host":	"smtp.gmail.com",
-	   "port" :     465,
-	   "ssl":	true,
-	   "active":	true
-	}
+* A valid email address configured in ```kibana.yml```
 ```
 
 #### Report Away!
