@@ -45,7 +45,7 @@ Report actions requires:
 
 * SENTINL 4.5+
 * PhantomJS installed on the Kibi/Kibana host, ie: ```npm install phantomjs-prebuilt -g```
-* A valid email address configured in ```kibana.yml```
+* A valid email configuration in ```kibana.yml```
 ```
 
 #### Report Away!
