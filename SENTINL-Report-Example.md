@@ -50,6 +50,8 @@ Report actions requires:
 #### Report Away!
 With a pinch of luck, you will soon receive your first report with a screenshot attached.
 
+------
 
-### Common Issues
-```Unhandled rejection Error: spawn phantomjs ENOENT```: PhantomJS is not available to Node-Horseman
+##### Common Issues
+* ```Unhandled rejection Error: spawn phantomjs ENOENT```
+    * PhantomJS is not available to Node-Horseman
