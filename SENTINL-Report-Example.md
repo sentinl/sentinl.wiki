@@ -48,5 +48,8 @@ Report actions requires:
 * A valid email configuration in ```kibana.yml```
 
 #### Report Away!
-With a pinch of luck, you will soon receive your first report with a screenshot attached:
-<img src="http://i.imgur.com/Fn7JXVP.png" />
+With a pinch of luck, you will soon receive your first report with a screenshot attached.
+
+
+### Common Issues
+```Unhandled rejection Error: spawn phantomjs ENOENT```: PhantomJS is not available to Node-Horseman
