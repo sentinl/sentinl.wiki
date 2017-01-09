@@ -19,6 +19,7 @@ Here is a timelion screeshot of a Loadbalancer Problem:
 How to do this? We need two watchers:
 
 * First the one to collect a most surprising ```req_runtime``` of every backend for every hour
+    * results insert in **atlas** index (using ```webhook``` and ```_bulk``` API)
 * The second watcher iterates every 5 minute over the **atlas** index to find anomalies to report
 
 
