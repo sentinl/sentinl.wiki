@@ -1,58 +1,9 @@
-<!--
-#### SENTINL Example Config
-Custom SENTINL settings can be stored and loaded from: ```/etc/sentinl.json```
-
-```json
-{
-  "es": {
-    "timefield":	"@timestamp",
-    "default_index":	"watcher",
-    "type": 	"watch",
-    "alarm_index":	"watcher_alarms"
-  },
-  "sentinl": {
-    "history": 20,
-    "results": 50
-  },
-  "settings" : {
-    "email" : {
-      "user":	"username",
-      "password":	"password",
-      "host":	"smtp.server.com",
-      "ssl":	true,
-      "active":	false
-    },
-  "slack" : {
-      "username":	"username",
-      "hook":	"https://hooks.slack.com/services/<token>",
-      "channel":	"#channel",
-      "active": 	false
-  	},
-    "webhook" : {
-      "method": "POST",
-      "host": "host",
-      "port": 9200,
-      "path": ":/{{payload.watcher_id}",
-      "body" : "{{payload.watcher_id}}{payload.hits.total}}",
-      "active": 	false
-  	},
-    "report" : {
-      "tmp_path" : "/tmp/",
-      "active": 	false
-    },
-    "pushapps" : {
-      "api_key" : "<pushapps API Key>",
-      "active":	false
-    }
-  }
-}
-
-```
-
--->
-
 ### SENTINL Configuration: yaml
 Sentinl is configured via parameters in the main Kibi _(or kibana)_ yaml file
+
+By default, all actions are disabled and will only produce log entries. To enable an action, configure the required parameters and set the ```active``` flag.
+
+
 
 #### Example
 
