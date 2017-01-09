@@ -10,7 +10,7 @@
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/SENTINL-SPY-Plugin)
     * [ Misc Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/SENTINL-Tutorial)
-    * [ Advanced Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
+    * [ ATLAS Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
 * [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
 
