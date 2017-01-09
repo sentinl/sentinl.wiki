@@ -7,7 +7,7 @@ _WARNING: This guide is a work-in-progress and should not be used as-is in produ
 
 ### Requirements
 
-* Elasticsearch 2.3.x
+* Elasticsearch 2.4.x
 * Kibi or Kibana 4.5+
 * shell + curl to execute commands
 
