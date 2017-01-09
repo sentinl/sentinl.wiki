@@ -1,4 +1,4 @@
-In this example contributed by @cherweg, we will implement the [ATLAS statistical anomaly detector](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-3) using SENTINL
+In this example, we will implement the [ATLAS statistical anomaly detector](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-3) using SENTINL
 
 
 Our situation:
@@ -244,3 +244,9 @@ The condition script tests whether the average runtime of the last bucket is gra
 
 The transform script does something similar an alerts array at the top of the payload.
 At the and we alert per email _(or REST POST, etc)_
+
+
+
+
+#### Credits
+Thanks to Christian (@cherweg) for contributing his examples for the community
