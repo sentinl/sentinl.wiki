@@ -8,7 +8,6 @@
 * [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Actions)
 * [ SENTINL Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/SENTINL-Alerts-in-Dashboard)
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/SENTINL-SPY-Plugin)
-* Examples
     * [ Misc Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/SENTINL-Tutorial)
     * [ Advanced Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
