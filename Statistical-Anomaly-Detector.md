@@ -9,7 +9,7 @@ Our situation:
 
 If we look at the 95th percentile of our consolidated backend runtimes we can´t see problems of a special backend service. If we draw a graph for every service, it will be to much to see a Problem.
 
-To solve this, we will implement the atlas algorithm:
+To solve this, we will implement the **atlas** algorithm:
 
 Here is a timelion screeshot of a Loadbalancer Problem:
 <img src="https://cloud.githubusercontent.com/assets/1556297/21767347/ea83d052-d673-11e6-8c04-366579500479.png"/>
