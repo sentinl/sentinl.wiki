@@ -3,7 +3,7 @@ In this example, we will implement the [ATLAS statistical anomaly detector](http
 
 Our situation:
 
-- We´ve an varnish-cache server as Frontend-LB and caching Proxy.
+- We´ve an varnish-cache server as Frontend-LB and caching Proxy
 - The backends are selected based on their ```first_url_part```
 - Backends are dynamically added or removed by our development teams (even new applications)
 
