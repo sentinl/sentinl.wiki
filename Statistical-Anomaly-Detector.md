@@ -1,12 +1,15 @@
+In this example, we will implement the [ATLAS statistical anomaly detector](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-3) using SENTINL
+
+
 Our situation:
 
-We´ve an varnish-cache server as Frontend-LB and caching Proxy.
-The backends are selected based on their first_url_part.
-Backends are dynamically added or removed by our development teams (even new applications).
-If we look at the 95th percentile of our consolidated backend runtimes we can´t see problems of a special backend service.
-If we draw a graph for every service, it will be to much to see a Problem.
+- We´ve an varnish-cache server as Frontend-LB and caching Proxy.
+- The backends are selected based on their ```first_url_part```
+- Backends are dynamically added or removed by our development teams (even new applications).
 
-So tried to implement the atlas algorithm as mentioned in the elastic blog entry:
+If we look at the 95th percentile of our consolidated backend runtimes we can´t see problems of a special backend service. If we draw a graph for every service, it will be to much to see a Problem.
+
+To solve this, we will implement the atlas algorithm:
 
 Here is a timelion screeshot of a Loadbalancer Problem:
 <img src="https://cloud.githubusercontent.com/assets/1556297/21767347/ea83d052-d673-11e6-8c04-366579500479.png"/>
@@ -15,8 +18,12 @@ Here is a timelion screeshot of a Loadbalancer Problem:
 
 How to do this? We need two watchers:
 
-* First the one to collect a most suprising req_runtime of every backend for ervery hour:
+* First the one to collect a most surprising ```req_runtime``` of every backend for every hour
+* The second watcher iterates every 5 minute over the **atlas** index to find anomalies to report
 
+
+### First Watcher
+This watcher will collect a most surprising ```req_runtime``` of every backend for every hour:
 ```json
 {
   "_index": "watcher",
@@ -143,8 +150,8 @@ How to do this? We need two watchers:
 
 The transform script makes the 90th suprise value of every buckes accessible for mustache and generates a NOW timestamp. The action writes the relevant values back to a seperate index named **atlas**.
 
-
-* The second watcher iterates ervery 5 minute over the **atlas** index to find anomalies to report
+### Second Watcher
+The second watcher iterates every 5 minutes over the **atlas** index to find anomalies to report:
 
 ```json
 {
@@ -233,7 +240,7 @@ The transform script makes the 90th suprise value of every buckes accessible for
 }
 ```
 
-The condition script tests whether the average runtime of the last bucket is grater than upper bound of the std_dev.
+The condition script tests whether the average runtime of the last bucket is grater than upper bound of the `` ```std_dev```.
 
-The transform script does somthing similar an alerts array at the top of the payload.
-At the and we alert per email (and later per Rest to icinga)
+The transform script does something similar an alerts array at the top of the payload.
+At the and we alert per email _(or REST POST, etc)_
