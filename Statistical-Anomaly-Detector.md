@@ -5,7 +5,7 @@ Our situation:
 
 - We´ve an varnish-cache server as Frontend-LB and caching Proxy.
 - The backends are selected based on their ```first_url_part```
-- Backends are dynamically added or removed by our development teams (even new applications).
+- Backends are dynamically added or removed by our development teams (even new applications)
 
 If we look at the 95th percentile of our consolidated backend runtimes we can´t see problems of a special backend service. If we draw a graph for every service, it will be to much to see a Problem.
 
