@@ -40,8 +40,8 @@ Sure! Just set watcher parameter ```_source.disable: true``` and SENTINL will by
 
 ---
 
-##### Q: Watcher are not running in my timezone - Why?
-SENTINL uses the UTC timezone internally to execute schedule. Future versions will allow adapting to localTimezone of the server executing Kibana/Kibi.
+##### Q: Watchers are not running in my timezone - Why?
+SENTINL uses the UTC timezone internally to execute schedule - While rolling watchers are not effected _(every x minutes)_ UTC timezone will be used for absolute timed executions. Future versions will allow adapting to localTimezone of the server executing Kibana/Kibi.
 
 ---
 
