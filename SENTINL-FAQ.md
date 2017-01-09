@@ -40,6 +40,11 @@ Sure! Just set watcher parameter ```_source.disable: true``` and SENTINL will by
 
 ---
 
+##### Q: Watcher are not running in my timezone - Why?
+SENTINL uses the UTC timezone internally to execute schedule. Future versions will allow adapting to localTimezone of the server executing Kibana/Kibi.
+
+---
+
 ##### Q: How can I avoid odd string encoding in mustache templates?
 When a string is carrying "invisible" encoding, you can pass it to mustache with triple brackets, ie: ```{{{key}}}``` to use the string unsanitized _(use with caution!)_
 
