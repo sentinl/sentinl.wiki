@@ -1,4 +1,4 @@
-In this example, we will implement the [ATLAS statistical anomaly detector](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-3) using SENTINL
+In this example contributed by @cherweg, we will implement the [ATLAS statistical anomaly detector](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-3) using SENTINL
 
 
 Our situation:
