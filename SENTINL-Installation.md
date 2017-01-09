@@ -19,3 +19,7 @@ cd sentinl && npm install && npm run package
 ```
 /opt/kibana/bin/kibana plugin -r sentinl
 ```
+
+----------
+
+NEXT: Proceed with [configuration](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
