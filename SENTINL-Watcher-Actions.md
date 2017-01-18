@@ -3,11 +3,11 @@ Currently supported __"actions"__ for SENTINL watchers:
 
 #### Email 
 Send Query results and message via Email/SMTP
-* Requires action settings in ```/etc/kaae.json```
+* Requires [action settings](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Config-Example) in ```kibana configuration```
 ```json
 "email" : {
 	"to" : "root@localhost",
-	   "from" : "kaae@localhost",
+	   "from" : "sentinl@localhost",
 	   "subject" : "Alarm Title",
 	   "priority" : "high",
 	   "body" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
@@ -17,11 +17,11 @@ Send Query results and message via Email/SMTP
 
 #### Email HTML
 Send Query results and message via Email/SMTP using HTML body
-* Requires action settings in ```/etc/kaae.json```
+* Requires  [action settings](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Config-Example) in ```kibana configuration```
 ```json
 "email_html" : {
 	   "to" : "root@localhost",
-	   "from" : "kaae@localhost",
+	   "from" : "sentinl@localhost",
 	   "subject" : "Alarm Title",
 	   "priority" : "high",
 	   "body" : "Series Alarm {{ payload._id}}: {{payload.hits.total}}",
@@ -58,7 +58,7 @@ Deliver message to remote API via Proxy - Telegram example:
 
 #### Slack
 Delivery Message to #Slack channel
-* Requires action settings in ```/etc/kaae.json``` 
+* Requires  [action settings](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Config-Example) in ```kibana configuration``` 
 ```json
   "slack" : {
 	   "channel": "#channel",
@@ -68,7 +68,7 @@ Delivery Message to #Slack channel
 ```
 #### Report *(BETA)*
 Take a website Snapshot using PhantomJS and send it via Email/SMTP
-* Requires email settings in ```/etc/kaae.json```
+* Requires  [action settings](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Config-Example) in ```kibana configuration```
 * Requires Pageres/PhantomJS: ```npm install -g pageres```
 ```json
    "report" : {
