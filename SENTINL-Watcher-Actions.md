@@ -92,6 +92,7 @@ Take a website Snapshot using PhantomJS and send it via Email/SMTP
         }
 ```
 
+<!--
 #### Elasticsearch Index 
 Store Query results and message to Elasticsearch index
 ```json
@@ -100,6 +101,8 @@ Store Query results and message to Elasticsearch index
 	   "message" : "Avg {{payload.aggregations.avg.value}} measurements in 5 minutes"
 	   }
 ```
+-->
+
 #### Console
 Output Query results and message to Console
 ```json
