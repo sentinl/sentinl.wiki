@@ -1,11 +1,29 @@
 ### SENTINL Configuration: yaml
 Sentinl is configured via parameters in the main Kibi _(or kibana)_ yaml file
 
-By default, all actions are disabled and will only produce log entries. To enable an action, configure the required parameters and set the ```active``` flag.
+By default, all actions are disabled and will only produce log entries. To enable one or more actions, configure the required parameters on each, and set the ```active``` flag.
+
+
+#### Example (minimal)
+
+```yaml
+sentinl:
+  settings:
+    email:
+      active: true
+      user: smtp_username
+      password: smtp_password
+      host: smtp.server.com
+      ssl: true
+    report:
+      active: true
+      tmp_path: /tmp/
+```
 
 
 
-#### Example
+
+#### Example (extended)
 
 ```yaml
 sentinl:
