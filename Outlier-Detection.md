@@ -119,9 +119,9 @@ match;
         "email": {
           "to": "root@localhost",
           "from": "sentinl@localhost",
-          "subject": "Series Alarm {{ payload._id}}: Anomaly Detected {{ payload.detections }} CDRs per Minute",
+          "subject": "Series Alarm {{ payload._id}}: User Anomaly {{ payload.detections }} CDRs per Minute",
           "priority": "high",
-          "body": "Series Alarm {{ payload._id}}: Anomaly Detected. Possible Offenders:\n {{#payload.offenders}} {{key_as_string}}: {{#top_sources.buckets}} IP: {{key}} ({{doc_count}} hits)\n {{/top_sources.buckets}} {{/payload.offenders}} "        }
+          "body": "Series Alarm {{ payload._id}}: Anomaly Detected. Possible Offenders: {{#payload.offenders}} \n{{key_as_string}}: {{doc_count}} {{#top_sources.buckets}}\n IP: {{key}} ({{doc_count}} failures) {{/top_sources.buckets}} {{/payload.offenders}} "        }
       }
     }
   }
