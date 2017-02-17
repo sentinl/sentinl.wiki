@@ -2,6 +2,7 @@
 
 ## Super-Basic Outlier Condition (exploded)
 ```
+var match=false; // false by default
 payload.offenders = new Array();
 payload.detections = new Array();
 function detect(data){
@@ -20,7 +21,6 @@ function detect(data){
    } 
  }
 }; 
-var match=false;
 var countarr=[]; 
 payload.aggregations.hits_per_hour.buckets.forEach(function(e){ 
   if(e.doc_count > 1) countarr.push(e.doc_count); 
