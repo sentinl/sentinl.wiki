@@ -1,4 +1,5 @@
 # SENTINL Outliers
+This example performs a brutal outlier detection against a bucket of detections in one go.
 
 ## Super-Basic Outlier Condition (exploded)
 ```
