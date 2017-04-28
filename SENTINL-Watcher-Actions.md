@@ -38,7 +38,8 @@ Deliver message to remote web API
 	   "host" : "remote.server", 
 	   "port" : 9200, 
 	   "path": ":/{{payload.watcher_id}", 
-	   "body" : "{{payload.watcher_id}}:{{payload.hits.total}}" 
+	   "body" : "{{payload.watcher_id}}:{{payload.hits.total}}",
+           "create_alert" : true
 	  }
 ```
 #### webHook via Proxy
@@ -52,7 +53,8 @@ Deliver message to remote API via Proxy - Telegram example:
           "body": "chat_id={chatId}&text=Count+total+hits:%20{{payload.hits.total}}",
           "headers": {
             "Content-Type": "application/x-www-form-urlencoded"
-          }
+          },
+          "create_alert" : true
         }
 ```
 
