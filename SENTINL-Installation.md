@@ -4,8 +4,11 @@
 * Kibana 4.5+
 
 ## Snapshot Plugin Install
+
+Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and choose the relevant version, ie: ```tag-4.6.4-4``` to use for installing the plugin:
+
 ```
-/opt/kibana/bin/kibana plugin --install sentinl -u https://github.com/sirensolutions/sentinl/releases/download/snapshot/sentinl-latest.tar.gz
+/opt/kibana/bin/kibana plugin --install sentinl -u https://github.com/sirensolutions/sentinl/releases/download/tag-4.6.4-4/sentinl.zip
 ```
 
 ## Dev Plugin Install
