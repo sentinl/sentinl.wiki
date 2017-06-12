@@ -1,9 +1,7 @@
 ## SentiNL Installation
 
-### Requirements
-* Kibana 4.5+
-
-## Snapshot Plugin Install
+## Kibana 4.x
+#### Snapshot Plugin Install
 
 Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and choose the relevant version, ie: ```tag-4.6.4-4``` to use for installing the plugin:
 
@@ -11,16 +9,28 @@ Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and
 /opt/kibana/bin/kibana plugin --install sentinl -u https://github.com/sirensolutions/sentinl/releases/download/tag-4.6.4-4/sentinl.zip
 ```
 
-## Dev Plugin Install
+#### Dev Plugin Install
 ```
 git clone https://github.com/sirensolutions/sentinl
 cd sentinl && npm install && npm run package
 /opt/kibana/bin/kibana plugin --install sentinl -u file://`pwd`/sentinl-latest.tar.gz
 ```
 
-## Dev Plugin Remove
+--------------
+## Kibana 5.x
+#### Snapshot Plugin Install
+
+Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and choose the relevant version, ie: ```tag-5.3.2``` to use for installing the plugin:
+
 ```
-/opt/kibana/bin/kibana plugin -r sentinl
+/opt/kibana/bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.3.2/sentinl.zip
+```
+
+#### Dev Plugin Install
+```
+git clone https://github.com/sirensolutions/sentinl
+cd sentinl && npm install && gulp package
+/opt/kibana/bin/kibana plugin --install sentinl -u file://`pwd`/target/gulp/sentinl.zip
 ```
 
 ----------
