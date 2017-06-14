@@ -13,6 +13,9 @@
 
 ---
 
+### New to SENTINL and Watchers?
+No Fear! Check out our SENTINL [presentation](https://www.slideshare.net/secret/gobTp9S3omqn9a) to get started off right!
+
 
 
 
