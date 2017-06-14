@@ -49,3 +49,22 @@ SENTINL uses the UTC timezone internally to execute schedule - While rolling wat
 When a string is carrying "invisible" encoding, you can pass it to mustache with triple brackets, ie: ```{{{key}}}``` to use the string unsanitized _(use with caution!)_
 
 ---
+
+##### Q: How can I use SENTINL with readonlyRest authentication?
+When using ```readonlyRest```, the following SENTINL exceptions should be added to its configuration:
+```
+- name: ALLOWPOST
+  type: allow
+  methods: [POST,HEAD,GET,DELETE,OPTIONS]
+  uri_re:  ^/watcher_alarms-.*/
+  hosts: [localhost] 
+  verbosity: info
+
+- name: ALLOWHEAD
+  type: allow
+  methods: [POST,HEAD,GET,DELETE]
+  uri_re:  ^/watcher.*/
+  hosts: [localhost] 
+  verbosity: info
+```
+---
