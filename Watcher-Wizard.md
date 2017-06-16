@@ -18,4 +18,5 @@ Our data might need adjustments or post processing. Process our payload using a 
 Our data is ready! Let's form a notification using the mustache templating language
 <img src="http://i.imgur.com/swzR4fo.png" >
 #### Step 6: Expert Mode
+Here's our fully formed SENTINL JSON watcher in its naked beauty
 <img src="http://i.imgur.com/6CSyx59.png" >
