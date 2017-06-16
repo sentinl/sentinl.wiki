@@ -23,14 +23,14 @@ cd sentinl && npm install && npm run package
 Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and choose the relevant version, ie: ```tag-5.3.2``` to use for installing the plugin:
 
 ```
-/opt/kibana/bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.3.2/sentinl.zip
+/usr/share/kibana/bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.3.2/sentinl.zip
 ```
 
 #### Dev Plugin Install
 ```
 git clone https://github.com/sirensolutions/sentinl
 cd sentinl && npm install && gulp package
-/opt/kibana/bin/kibana plugin --install sentinl -u file://`pwd`/target/gulp/sentinl.zip
+/usr/share/kibana/bin/kibana plugin --install sentinl -u file://`pwd`/target/gulp/sentinl.zip
 ```
 
 ----------
