@@ -1,6 +1,6 @@
 ## SentiNL Installation
 
-## Libraries to install
+### Libraries to install
 Debian, Ubuntu
 ```
 sudo apt-get install libfontconfig libfreetype6
