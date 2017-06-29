@@ -68,3 +68,38 @@ When using ```readonlyRest```, the following SENTINL exceptions should be added 
   verbosity: info
 ```
 ---
+
+
+##### Q: How can I use SENTINL with SearchGuard authentication?
+Here's an example provided by our Community to use SENTINL + SearchGuard
+```
+sg_kibana_server:
+  cluster:
+      - CLUSTER_MONITOR
+      - CLUSTER_COMPOSITE_OPS
+      - cluster:admin/xpack/monitoring/bulk
+      - indices:admin/template/get
+      - indices:admin/template/put
+  indices:
+    '?kibana':
+      '*':
+        - ALL
+    'watcher*':
+      '*':
+        - ALL
+```
+
+SENTINL needs access to watcher* indexes and admin/template/{put,get}. CLUSTER_MONITOR and CLUSTER_COMPOSITE_OPS are needed for normal Kibana operations.
+
+```
+CLUSTER_MONITOR:
+  - cluster:monitor/*
+CLUSTER_COMPOSITE_OPS:
+  - "indices:data/write/bulk*"
+  - "indices:admin/aliases*"
+  - "indices:data/read/mget*"
+  - "indices:data/read/msearch"
+  - "indices:data/read/mtv*"
+  - "indices:data/read/coordinate-msearch*"
+```
+---
