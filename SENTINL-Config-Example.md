@@ -42,6 +42,7 @@ sentinl:
       password: password
       host: smtp.server.com
       ssl: true
+      timeout: 10000  # mail server connection timeout
     slack:
       active: false
       username: username
