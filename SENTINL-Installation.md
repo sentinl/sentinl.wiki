@@ -1,5 +1,15 @@
 ## SentiNL Installation
 
+## Libraries to install
+Debian, Ubuntu
+```
+sudo apt-get install libfontconfig libfreetype6
+```
+Centos
+```
+sudo yum install fontconfig freetype
+```
+
 ## Kibana 4.x
 #### Snapshot Plugin Install
 
