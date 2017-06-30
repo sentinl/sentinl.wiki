@@ -92,4 +92,5 @@ sg_kibana_server:
        - CRUD
 
 ```
+You have to reinitialize Search Guard afterwards, for example ```./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/search-guard-5/sgconfig/ -icl -ts config/truststore.jks -ks config/keystore.jks -h localhost -p 9300 -nhnv```
 ---
