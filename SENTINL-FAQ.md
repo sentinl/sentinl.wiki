@@ -77,29 +77,19 @@ sg_kibana_server:
   cluster:
       - CLUSTER_MONITOR
       - CLUSTER_COMPOSITE_OPS
-      - cluster:admin/xpack/monitoring/bulk
-      - indices:admin/template/get
-      - indices:admin/template/put
   indices:
     '?kibana':
       '*':
-        - ALL
+        - INDICES_ALL
     'watcher*':
       '*':
-        - ALL
-```
+       - MONITOR
+       - CREATE_INDEX
+       - CRUD
+       - SEARCH
+    'another_index*':
+      '*':
+       - CRUD
 
-SENTINL needs access to watcher* indexes and admin/template/{put,get}. CLUSTER_MONITOR and CLUSTER_COMPOSITE_OPS are needed for normal Kibana operations.
-
-```
-CLUSTER_MONITOR:
-  - cluster:monitor/*
-CLUSTER_COMPOSITE_OPS:
-  - "indices:data/write/bulk*"
-  - "indices:admin/aliases*"
-  - "indices:data/read/mget*"
-  - "indices:data/read/msearch"
-  - "indices:data/read/mtv*"
-  - "indices:data/read/coordinate-msearch*"
 ```
 ---
