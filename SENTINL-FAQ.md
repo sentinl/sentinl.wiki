@@ -72,6 +72,8 @@ When using ```readonlyRest```, the following SENTINL exceptions should be added 
 
 ##### Q: How can I use SENTINL with SearchGuard authentication?
 Here's an example provided by our Community to use SENTINL + SearchGuard
+
+1. Edit the `sg_kibana_server` role in sg_roles.yml:
 ```
 sg_kibana_server:
   cluster:
@@ -83,16 +85,17 @@ sg_kibana_server:
         - INDICES_ALL
     'watcher*':
       '*':
-       - MONITOR
+       - MANAGE
        - CREATE_INDEX
-       - CRUD
+       - INDEX
+       - READ
+       - WRITE
+       - DELETE
        - SEARCH
-    'another_index*':
-      '*':
-       - CRUD
 
 ```
-You have to reinitialize Search Guard afterwards, for example 
+
+2. Reinitialize Search Guard afterwards, for example 
 ```
 elasticsearch-5.4.0$ ./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/search-guard-5/sgconfig/ -icl -ts config/truststore.jks -ks config/keystore.jks -h localhost -p 9300 -nhnv
 ```
