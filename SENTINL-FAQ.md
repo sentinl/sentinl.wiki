@@ -91,7 +91,6 @@ sg_kibana_server:
        - READ
        - WRITE
        - DELETE
-       - SEARCH
 
 ```
 
