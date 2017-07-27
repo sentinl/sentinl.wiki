@@ -62,4 +62,3 @@ sentinl:
       active: false
       api_key: '<pushapps API Key>'  
 ```
-
