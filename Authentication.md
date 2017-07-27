@@ -17,6 +17,6 @@ sentinl:
       verify_certificate: false
       path_to_pem: '/home/kibi/.pem/sentinl.pem'  # put path to .pem, to verify HTTPS certificate
       encryption: # this used to encrypt wather password
-        algorythm: 'aes256',
+        algorithm: 'aes256',
         password: '3zTvzrVC61jmV54rIYu1545x4TlY'
 ```
