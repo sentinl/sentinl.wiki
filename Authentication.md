@@ -1,6 +1,7 @@
 **Draft**
 
 Authentication options.
+[list of algorithms](https://gist.github.com/SergeyBondarenko/f7200b20e34c5e7a4fc4f0234549e2bb#file-a-list-of-node-js-crypto-lib-algorithms)
 
 ```
 sentinl:
@@ -16,6 +17,6 @@ sentinl:
       verify_certificate: false
       path_to_pem: '/home/kibi/.pem/sentinl.pem'  # put path to .pem, to verify HTTPS certificate
       encryption: # this used to encrypt wather password
-        algorythm: 'aes256', # [a list of algorithms](https://gist.github.com/SergeyBondarenko/f7200b20e34c5e7a4fc4f0234549e2bb#file-a-list-of-node-js-crypto-lib-algorithms)
+        algorythm: 'aes256',
         password: '3zTvzrVC61jmV54rIYu1545x4TlY'
 ```
