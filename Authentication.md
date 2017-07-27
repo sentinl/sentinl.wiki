@@ -10,7 +10,7 @@ sentinl:
       enabled: true
       mode: 'basic'  # for now only 'basic' mode exists
       https: true,
-      admin_username: sentinl
+      admin_username: sentinl  # user to execute system level operations
       admin_password: password
       user_index 'sentinl_users'  # index where watcher user/password saved
       user_type: 'user'
