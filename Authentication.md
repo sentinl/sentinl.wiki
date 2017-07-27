@@ -7,16 +7,16 @@ Authentication options in `kibana/config/kibana.yml`:
 sentinl:
   settings:
     authentication:
-      enabled: true  # required 
-      mode: 'basic'  # required; for now only 'basic' mode exists
+      enabled: true 
+      mode: 'basic'  # for now only 'basic' mode exists
       https: true,
-      admin_username: sentinl  # required; user to execute system level operations
-      admin_password: password  # required
-      user_index 'sentinl_users'  # required; index where watcher user/password saved
-      user_type: 'user'  # required
+      admin_username: sentinl  # user to execute system level operations
+      admin_password: password 
+      user_index 'sentinl_users'  # index where watcher user/password saved
+      user_type: 'user' 
       verify_certificate: false
       path_to_pem: '/home/kibi/.pem/sentinl.pem'  # put path to .pem, to verify HTTPS certificate
-      encryption: # required; this used to encrypt wather password
+      encryption: # this used to encrypt wather password
         algorithm: 'aes256',
         password: '3zTvzrVC61jmV54rIYu1545x4TlY'
 ```
