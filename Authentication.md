@@ -1,9 +1,8 @@
 **Draft**
 
-Since Sentinl v5 there is `authentication` option. Using it you can authenticate watchers if authentication used by Elasticsearch. Every watcher can have a separate user/password to access certain indexes. The level of access should be defined by Elasticsearch access control app, for example [Search Guard](https://github.com/floragunncom/search-guard).
+Since Sentinl v5 there is `authentication` option. Use it to authenticate watchers if authentication required by Elasticsearch. Every watcher can have a separate user/password to access certain indexes. The level of access should be defined by Elasticsearch access control app, for example [Search Guard](https://github.com/floragunncom/search-guard).
 
 Authentication options.
-[list of algorithms](https://gist.github.com/SergeyBondarenko/f7200b20e34c5e7a4fc4f0234549e2bb#file-a-list-of-node-js-crypto-lib-algorithms)
 
 ```
 sentinl:
@@ -22,3 +21,5 @@ sentinl:
         algorithm: 'aes256',
         password: '3zTvzrVC61jmV54rIYu1545x4TlY'
 ```
+
+Every watcher password is encrypted, [here is a list of available algorithms.](https://gist.github.com/SergeyBondarenko/f7200b20e34c5e7a4fc4f0234549e2bb#file-a-list-of-node-js-crypto-lib-algorithms).
