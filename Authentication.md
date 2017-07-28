@@ -1,6 +1,6 @@
-**Draft**
+**It works only with** [Search Guard](https://github.com/floragunncom/search-guard).
 
-Since Sentinl v5 there is `authentication` option. Use it to authenticate watchers if authentication required by Elasticsearch. Every watcher can have a separate user/password to access certain indexes. Every watcher password is encrypted. The level of access should be defined by Elasticsearch access control plugin, for example [Search Guard](https://github.com/floragunncom/search-guard).
+Since Sentinl v5 there is `authentication` option. Use it to authenticate watchers if authentication required by Elasticsearch. Every watcher can have a separate user/password to access certain indexes. Every watcher password is encrypted. The level of access should be defined by Elasticsearch access control plugin, [Search Guard](https://github.com/floragunncom/search-guard).
 
 Authentication options in `kibana/config/kibana.yml`:
 ```
