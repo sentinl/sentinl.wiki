@@ -54,7 +54,7 @@
 ```
 
 
-### SENTINL: TRANSFORM EXAMPLE:
+### SENTINL: TRANSFORM EXAMPLE (ES 2.x):
 ```json
 {
   "_index": "watcher",
