@@ -45,8 +45,10 @@ SENTINL uses the UTC timezone internally to execute schedule - While rolling wat
 
 ---
 
-##### Q: How can I avoid odd string encoding in mustache templates?
-When a string is carrying "invisible" encoding, you can pass it to mustache with triple brackets, ie: ```{{{key}}}``` to use the string unsanitized _(use with caution!)_
+##### Q: How can I avoid string encoding in mustache templates output?
+When using mustache templates, all variables are HTML escaped by default. If you want to return unescaped HTML, use the triple mustache: {{{name}}}.
+
+
 
 ---
 
