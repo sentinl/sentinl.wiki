@@ -46,7 +46,7 @@ SENTINL uses the UTC timezone internally to execute schedule - While rolling wat
 ---
 
 ##### Q: How can I avoid string encoding in mustache templates output?
-When using mustache templates, all variables are HTML escaped by default. If you want to return unescaped HTML, use the triple mustache: {{{name}}}.
+When using mustache templates, all variables are HTML escaped by default. If you want to return unescaped HTML, use the triple mustache: {{{name}}}. You can also use & to unescape a variable: {{& name}}. This may be useful when changing delimiters (see [documentation](https://mustache.github.io/mustache.5.html))
 
 
 
