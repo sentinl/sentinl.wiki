@@ -101,3 +101,7 @@ sg_kibana_server:
 elasticsearch-5.4.0$ ./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/search-guard-5/sgconfig/ -icl -ts config/truststore.jks -ks config/keystore.jks -h localhost -p 9300 -nhnv
 ```
 ---
+
+##### Q: Why are prebuilt SENTINL packages so big?
+SENTINL prebuilt packages include PhantomJS binaries, occupying most of the archive space.
+---
