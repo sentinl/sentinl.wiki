@@ -104,4 +104,6 @@ elasticsearch-5.4.0$ ./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/searc
 
 ##### Q: Why are prebuilt SENTINL packages so big?
 SENTINL prebuilt packages include PhantomJS binaries, occupying most of the archive space.
+
+
 ---
