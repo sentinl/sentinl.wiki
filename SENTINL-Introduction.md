@@ -1,6 +1,6 @@
 <img src="https://camo.githubusercontent.com/44ce03256400f1c096ab8e96a22e43508001939b/687474703a2f2f692e696d6775722e636f6d2f7334544b7062462e706e67" width="300"/>
 
-## What is SENTINL?
+### What is SENTINL?
 SENTINL is an App Plugin extending Kibana or KiBi with dynamic Alerting and Reporting functionality
 
 > “Designed to monitor, validate and inform users and systems on data series changes using
@@ -9,7 +9,7 @@ SENTINL is an App Plugin extending Kibana or KiBi with dynamic Alerting and Repo
 > remote APIs for data and commands, generating new Elasticsearch documents, arbitrary
 > metrics towards any other platform, planting triggers for itself to use and so much more. “
 
-## SENTINEL vs. X-PACK WATCHER
+### SENTINEL vs. X-PACK
 **SENTINL** provides X-Pack-like Alerting & Reporting functionality directly within Kibi & Kibana in form of a powerful plugin, leveraging all available native features such as secure client for queries and extending the UI with tools for managing configuration, scheduling and handling executions of user Alerts and Reports.
 
 **SENTINL** is also transparent to the Elasticsearch cluster(s) it monitors, appearing as a
@@ -49,3 +49,5 @@ Some Examples for illustration:
   * QUESTION: Are there any public leaks about my data I was not aware of?
   * WATCHER: query for user emails included in published leaks ingested from third parties.
   * ACTION: Save hits in secondary result Index. Notify via email if leak was not known in a secondary Watcher
+
+--------
