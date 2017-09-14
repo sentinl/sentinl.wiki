@@ -36,14 +36,70 @@ fully supports the Siren Join capabilities out of the box.
 ```json
 
 ```
+----------
 
 ### Condition
-The condition block is the “entry gate” into the processing
-pipeline of a Watcher and determines its triggered status.
-Condition can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. Complex conditions are provided as modules _(anomaly, range, etc)_
+The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. Conditions can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. Complex conditions are provided as modules _(anomaly, range, etc)_
+
+```
+    "condition": {
+      "script": {
+        "script": "payload.hits.total > 100"
+      }
+    }
+```
+
+A. Static detection
+```
+{
+  "script": {
+    "script": "payload.hits.total > 0"
+  },
+  "anomaly": {
+    "field_to_check": "fieldName",
+    "normal_values": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ]
+  }
+}
+```
+
+B. Dynamic detection
+```
+{
+  "script": {
+    "script": "payload.hits.total > 0"
+  },
+  "anomaly": {
+    "field_to_check": "fieldName"
+  }
+}
+```
+
+B. Range detection
+```
+{
+  "script": {
+    "script": "payload.hits.total > 0"
+  },
+  "range": {
+    "field_to_check": "fieldName",
+    "min": 50,
+    "max": 150,
+    "tolerance": 5
+  }
+}
+```
 
 * On true condition, the pipeline will proceed further.
 * On false condition, the pipeline will stop until its next invocation.
+
+----------
 
 ### Transform
 The transform block is the wild member of the family and
@@ -52,16 +108,24 @@ pipeline before delivery to actions using pure javascript expressions.
 From converting format types, through generating brand new
 payload keys and interpolating data, transform is the way up.
 
-The script expects a boolean condition to trigger actions.
+```
+    "transform": {
+      "script": {
+        "script": "payload.myvar = payload.aggregations.response_time_outlier.values['95.0']"
+      }
+    }
+```
+
+The script expects a boolean condition to trigger actions.<br>
 A false condition can be forced to stop the execution.
 
+----------
+
 ### Actions
-Actions are used to deliver any results obtained by a
-Watcher to users, APIs or new documents in the cluster.
-Multiple Actions and Groups can be defined for each.
-Actions use the {{ mustache }} logic-less template syntax,
-and work by iterating arrays and expanding tags in a
-template using values provided in the response payload.
+Actions are used to deliver any results obtained by a Watcher to users, APIs or new documents in the cluster.
+Multiple Actions and Groups can be defined for each. Actions use the ```{{ mustache }}``` logic-less template syntax, and work by iterating arrays and expanding tags in a template using values provided in the response payload.
+
+A dedicated page is available with supported [Actions](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Actions)
 
 -------
 
