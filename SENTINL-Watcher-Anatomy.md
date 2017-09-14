@@ -26,6 +26,8 @@ simple text expressions using the NodeJS later module.
 
 ![image](https://user-images.githubusercontent.com/1423657/30432066-cce5edf4-9960-11e7-8269-a3f696441308.png)
 
+----------
+
 ### Input Query
 The input parameter is the key element of a watcher, and
 defines a dynamic range index query feeding the circuit.
@@ -34,7 +36,17 @@ including server side scripts in supported languages and
 fully supports the Siren Join capabilities out of the box.
 
 ```json
-
+    "input": {
+      "search": {
+        "request": {
+          "index": [
+            "<mos-{now/d}>",
+            "<mos-{now/d-1d}>"
+          ],
+          "body": {}
+        }
+      }
+    }
 ```
 ----------
 
@@ -129,7 +141,7 @@ A dedicated page is available with supported [Actions](https://github.com/sirens
 
 -------
 
-### Watcher Example
+### Full Watcher Example
 ```json
 {
   "_index": "watcher",
