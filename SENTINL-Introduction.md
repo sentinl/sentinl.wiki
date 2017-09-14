@@ -19,7 +19,7 @@ Powered by the many I/O modules the Node.JS community offers, SENTINL usage is n
 limited to Elasticsearch and its capabilities can easily be extended to fully interface with
 third party data sources and platforms for ingress and egress data.
 
-### What is a Watcher?
+### WHAT IS A WATCHER?
 
 **SENTINL** allows automation of recurring “questions” (as queries) by using Watchers.
 
