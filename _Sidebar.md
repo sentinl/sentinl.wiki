@@ -1,9 +1,9 @@
 [SENTINL Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
 * [ Introduction](https://github.com/elasticfence/kaae/wiki/SENTINL-Introduction)
-* [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
-* [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
-* [ Authentication](https://github.com/sirensolutions/sentinl/wiki/Authentication)
+     * [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
+     * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
+     * [ Authentication](https://github.com/sirensolutions/sentinl/wiki/Authentication)
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Anatomy)
 * [ Watcher Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Report-Example)
@@ -14,5 +14,4 @@
     * [ Nagios NRDP](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ ATLAS Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
-* [ROADMAP](https://github.com/elasticfence/kaae/wiki/KAAE-ROADMAP) 
 
