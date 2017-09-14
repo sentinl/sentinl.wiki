@@ -135,7 +135,9 @@ A false condition can be forced to stop the execution.
 
 ### Actions
 Actions are used to deliver any results obtained by a Watcher to users, APIs or new documents in the cluster.
-Multiple Actions and Groups can be defined for each. Actions use the ```{{ mustache }}``` logic-less template syntax, and work by iterating arrays and expanding tags in a template using values provided in the response payload.
+Multiple Actions and Groups can be defined for each. 
+
+Actions use the ```{{ mustache }}``` logic-less template syntax, and work by iterating arrays and expanding tags in a template using values provided in the response payload.
 
 A dedicated page is available with supported [Actions](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Actions)
 
