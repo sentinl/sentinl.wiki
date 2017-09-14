@@ -1,21 +1,22 @@
 <img src="https://camo.githubusercontent.com/44ce03256400f1c096ab8e96a22e43508001939b/687474703a2f2f692e696d6775722e636f6d2f7334544b7062462e706e67" width="300"/>
 
 ## Watcher Anatomy
+A SENTINL watcher is created using the following structure:
 
 ➔ Trigger Schedule <br>
-  When and How to run the Watcher
+>     When and How to run the Watcher
 
 ➔ Input Query  <br>
-  What Query or Join Query to Execute
+>     What Query or Join Query to Execute
 
-➔ Condition Script  <br>
-  How to conditionally Analyze Response
+➔ Condition <br>
+>     How to conditionally Analyze Response
 
-➔ Transform Script  <br>
-  How to Adapt or Post-Process data
+➔ Transform <br>
+>     How to Adapt or Post-Process data
 
 ➔ Actions  <br>
-  How to Notify users about this event
+>     How to Notify users about this event
 
 
 ----------
