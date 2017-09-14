@@ -10,7 +10,6 @@
      * [ Condition ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#condition)
      * [ Transform ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#transform)
      * [ Actions ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#actions)
-
 * [ Watcher Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Report-Example)
 * [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Actions)
