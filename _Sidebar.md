@@ -1,5 +1,6 @@
 [SENTINL Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
+* [ Introduction](https://github.com/elasticfence/kaae/wiki/SENTINL-Introduction)
 * [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
 * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
 * [ Authentication](https://github.com/sirensolutions/sentinl/wiki/Authentication)
