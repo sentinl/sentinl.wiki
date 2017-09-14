@@ -19,6 +19,9 @@ No Fear! Check out our SENTINL [presentation](https://www.slideshare.net/secret/
 ### First time issues?
 Check out our [FAQ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-FAQ) to see if your problem was already handled.
 
+### Watcher Life-Cycle
+![image](https://user-images.githubusercontent.com/1423657/30432947-77a4506c-9963-11e7-93a0-6595fc353a8c.png)
 
+![image](https://user-images.githubusercontent.com/1423657/30433048-bc560f7a-9963-11e7-93e3-d43a8eb3c1d3.png)
 
 
