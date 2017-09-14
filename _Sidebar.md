@@ -5,6 +5,12 @@
      * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
      * [ Authentication](https://github.com/sirensolutions/sentinl/wiki/Authentication)
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Anatomy)
+     * [ Trigger Schedule ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#trigger-schedule)
+     * [ Input Query ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#input-query)
+     * [ Condition ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#condition)
+     * [ Transform ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#transform)
+     * [ Actions ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#actions)
+
 * [ Watcher Examples](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Examples)
 * [ Report Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Report-Example)
 * [ Watcher Actions](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Actions)
