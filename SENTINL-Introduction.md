@@ -1,67 +1,51 @@
 <img src="https://camo.githubusercontent.com/44ce03256400f1c096ab8e96a22e43508001939b/687474703a2f2f692e696d6775722e636f6d2f7334544b7062462e706e67" width="300"/>
 
-## Watcher Anatomy
-A SENTINL watcher is created using the following structure:
+## What is SENTINL?
+SENTINL is an App Plugin extending Kibana or KiBi with dynamic Alerting and Reporting functionality
 
-➔ Trigger Schedule <br>
->     When and How to run the Watcher
+> “Designed to monitor, validate and inform users and systems on data series changes using
+> standard or join queries, programmable result validators, transformers and templates to
+> send out notifications using a variety of configurable actions reaching users, interfacing with
+> remote APIs for data and commands, generating new Elasticsearch documents, arbitrary
+> metrics towards any other platform, planting triggers for itself to use and so much more. “
 
-➔ Input Query  <br>
->     What Query or Join Query to Execute
+## SENTINEL vs. X-PACK WATCHER
+**SENTINL** provides X-Pack-like Alerting & Reporting functionality directly within Kibi & Kibana in form of a powerful plugin, leveraging all available native features such as secure client for queries and extending the UI with tools for managing configuration, scheduling and handling executions of user Alerts and Reports.
 
-➔ Condition <br>
->     How to conditionally Analyze Response
+**SENTINL** is also transparent to the Elasticsearch cluster(s) it monitors, appearing as a
+regular client and requiring no complex installation, restarts and no licensing fees.
 
-➔ Transform <br>
->     How to Adapt or Post-Process data
+Powered by the many I/O modules the Node.JS community offers, SENTINL usage is not
+limited to Elasticsearch and its capabilities can easily be extended to fully interface with
+third party data sources and platforms for ingress and egress data.
 
-➔ Actions  <br>
->     How to Notify users about this event
+### What is a Watcher?
 
+**SENTINL** allows automation of recurring “questions” (as queries) by using Watchers.
 
-----------
-### Trigger Schedule
-The schedule defines a set of constraints that must be met to
-execute a saved watcher. Any number of constraints can be
-added to a single schedule, and multiple rules can be
-combined to achieve complex intervals, programmed using
-simple text expressions using the NodeJS later module.
+Some Examples for illustration:
 
-![image](https://user-images.githubusercontent.com/1423657/30432066-cce5edf4-9960-11e7-8269-a3f696441308.png)
+* HIT COUNT PER HOUR
+  * QUESTION: How many hits does index X receive hourly?
+  * WATCHER: query index and return count of hits in last hour
+  * ACTION: Notify with number of Hits per hour
 
-### Input Query
-The input parameter is the key element of a watcher, and
-defines a dynamic range index query feeding the circuit.
-The input field accepts any standard Elasticsearch query
-including server side scripts in supported languages and
-fully supports the Siren Join capabilities out of the box.
+* METRIC THRESHOLDS
+  * QUESTION: Is any of my monitored metrics surpassing a certain value?
+  * WATCHER: query index and type for specific values, aggregated by an arbitrary field.
+  * ACTION: Notify with aggs bucket details every time a threshold is surpassed or spike anomaly detected.
 
-```json
+* BLACKLISTS HITS
+  * QUESTION: Is any of my users trying to reach blacklisted destinations?
+  * WATCHER: query firewall logs comparing destination IPs to a blacklist.
+  * ACTION: Notify admin via email if any IP >= 10 matches returned
 
-```
+* FAILED LOGINS
+  * QUESTION: Are there recurring failure attempts authenticating users on my network?
+  * WATCHER: query active directory logs for login failures in last hour and compare to user index. .
+  * ACTION: Notify admin via webhook if >= 10 matches returned
 
-### Condition
-The condition block is the “entry gate” into the processing
-pipeline of a Watcher and determines its triggered status.
-Condition can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. Complex conditions are provided as modules _(anomaly, range, etc)_
-
-* On true condition, the pipeline will proceed further.
-* On false condition, the pipeline will stop until its next invocation.
-
-### Transform
-The transform block is the wild member of the family and
-can be used to inject simple or complex logic into the
-pipeline before delivery to actions using pure javascript expressions.
-From converting format types, through generating brand new
-payload keys and interpolating data, transform is the way up.
-
-The script expects a boolean condition to trigger actions.
-A false condition can be forced to stop the execution.
-
-### Actions
-Actions are used to deliver any results obtained by a
-Watcher to users, APIs or new documents in the cluster.
-Multiple Actions and Groups can be defined for each.
-Actions use the {{ mustache }} logic-less template syntax,
-and work by iterating arrays and expanding tags in a
-template using values provided in the response payload.
+* LEAK DETECTION (chain)
+  * QUESTION: Are there any public leaks about my data I was not aware of?
+  * WATCHER: query for user emails included in published leaks ingested from third parties.
+  * ACTION: Save hits in secondary result Index. Notify via email if leak was not known in a secondary Watcher
