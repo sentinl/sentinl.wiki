@@ -4,6 +4,7 @@
      * [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
      * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
      * [ Authentication](https://github.com/sirensolutions/sentinl/wiki/Authentication)
+     * [ API](https://github.com/sirensolutions/sentinl/wiki/API)
 * [ Watcher Anatomy](https://github.com/elasticfence/kaae/wiki/SENTINL-Watcher-Anatomy)
      * [ Trigger Schedule ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#trigger-schedule)
      * [ Input Query ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#input-query)
