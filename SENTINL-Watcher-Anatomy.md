@@ -51,7 +51,7 @@ fully supports the Siren Join capabilities out of the box.
 ----------
 
 ### Condition
-The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. Conditions can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. Complex conditions are provided as modules _(anomaly, range, etc)_
+The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. Conditions can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. 
 
 ```
     "condition": {
@@ -60,6 +60,7 @@ The condition block is the “entry gate” into the processing pipeline of a Wa
       }
     }
 ```
+#### Complex conditions are provided as modules _(anomaly, range, etc)_
 
 A. Static detection
 ```
