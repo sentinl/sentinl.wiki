@@ -218,18 +218,33 @@ Use for getting documents which have a value in between some values. For example
 ----------
 
 ### Transform
-The transform block is the wild member of the family and
-can be used to inject simple or complex logic into the
-pipeline before delivery to actions using pure javascript expressions.
-From converting format types, through generating brand new
-payload keys and interpolating data, transform is the way up.
+A Transform processes and changes the payload in the watch execution context to prepare it for the watch actions.
 
+#### Script transform
+A transform that executes a script (JavaScript) on the current payload and replaces it with a newly generated one. 
+
+Use it for
+- converting format types
+- generating brand new payload keys 
+- interpolating data
+- etc.
+
+Create new payload property:
 ```
-    "transform": {
-      "script": {
-        "script": "payload.myvar = payload.aggregations.response_time_outlier.values['95.0']"
-      }
-    }
+"transform": {
+  "script": {
+    "script": "payload.myvar = payload.aggregations.response_time_outlier.values['95.0']"
+  }
+}
+```
+
+Filter aggregation buckets:
+```
+"transform": {
+  "script": {
+    "script": "payload.newlist=[]; payload.payload.aggregations['2'].buckets.filter(function( obj ) { return obj.key; }).forEach(function(bucket){ console.log(bucket.key); if (doc_count.length > 1){ payload.newlist.push({name: bucket.key }); }});"
+  }
+}
 ```
 
 The script expects a boolean condition to trigger actions.<br>
