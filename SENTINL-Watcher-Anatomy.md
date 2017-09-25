@@ -67,6 +67,8 @@ Use the `never `condition to set the condition to `false`. This means the watch 
   "never" : {}
 }
 ```
+
+#### Compare condition
 Use the `compare` condition to perform a simple comparison against a value in the watch payload. 
 ```
 {
@@ -77,6 +79,11 @@ Use the `compare` condition to perform a simple comparison against a value in th
 }
 ```
 Comparison operators (apply to numeric, string and date)
+<table>
+<tr><th>1</th></tr>
+<tr><td>2</td></tr>
+</table>
+```
 | Name        | Description           |
 | ------------- |:-------------:|
 | eq      | Returns` true` when the resolved value equals the given one |
@@ -85,6 +92,7 @@ Comparison operators (apply to numeric, string and date)
 | gte      | Returns `true` when the resolved value is greater/equal than/to the given one |
 | lt      | Returns `true` when the resolved value is less than the given one      |
 | lte | Returns `true` when the resolved value is less/equal than/to the given one      |
+```
 
 #### Complex conditions are provided as modules _(anomaly, range, etc)_
 
