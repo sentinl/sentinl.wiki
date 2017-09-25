@@ -261,7 +261,7 @@ Create new payload property:
 ```
 "transform": {
   "script": {
-    "script": "payload.myvar = payload.aggregations.response_time_outlier.values['95.0']"
+    "script": "payload.outliers = payload.aggregations.response_time_outlier.values['95.0']"
   }
 }
 ```
