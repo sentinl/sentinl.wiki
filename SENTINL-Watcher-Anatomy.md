@@ -81,32 +81,32 @@ Use the `compare` condition to perform a simple comparison against a value in th
 Comparison operators (apply to numeric, string and date)
 <table>
   <tr>
-    <th>**Name**</th>
-    <th>**Description**</th>
+    <th>Name</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>eq</td>
-    <td>Returns `true` when the resolved value equals the given one</td>
+    <td>Returns true when the resolved value equals the given one</td>
   </tr>
   <tr>
     <td>not_eq</td>
-    <td>Returns `true` when the resolved value does not equal the given one</td>
+    <td>Returns true when the resolved value does not equal the given one</td>
   </tr>
   <tr>
     <td>gt</td>
-    <td>Returns `true` when the resolved value is greater than the given one</td>
+    <td>Returns true when the resolved value is greater than the given one</td>
   </tr>
   <tr>
     <td>gte</td>
-    <td>Returns `true` when the resolved value is greater/equal than/to the given one</td>
+    <td>Returns true when the resolved value is greater/equal than/to the given one</td>
   </tr>
   <tr>
     <td>lt</td>
-    <td>Returns `true` when the resolved value is less than the given one</td>
+    <td>Returns true when the resolved value is less than the given one</td>
   </tr>
   <tr>
     <td>lte</td>
-    <td>Returns `true` when the resolved value is less/equal than/to the given one</td>
+    <td>Returns true when the resolved value is less/equal than/to the given one</td>
   </tr>
 </table>
 
