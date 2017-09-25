@@ -67,6 +67,24 @@ Use the `never `condition to set the condition to `false`. This means the watch 
   "never" : {}
 }
 ```
+Use the `compare` condition to perform a simple comparison against a value in the watch payload. 
+```
+{
+  "compare" : {
+    "payload.hits.total" : { 
+      "gte" : 5 
+    }
+}
+```
+Comparison operators (apply to numeric, string and date)
+| Name        | Description           |
+| ------------- |:-------------:|
+| eq      | Returns` true` when the resolved value equals the given one |
+| not_eq      | Returns `true` when the resolved value does not equal the given one      |
+| gt | Returns `true` when the resolved value is greater than the given one       |
+| gte      | Returns `true` when the resolved value is greater/equal than/to the given one |
+| lt      | Returns `true` when the resolved value is less than the given one      |
+| lte | Returns `true` when the resolved value is less/equal than/to the given one      |
 
 #### Complex conditions are provided as modules _(anomaly, range, etc)_
 
