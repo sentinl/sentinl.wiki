@@ -60,6 +60,14 @@ The condition block is the “entry gate” into the processing pipeline of a Wa
       }
     }
 ```
+#### Never condition
+Use the `never `condition to set the condition to `false`. This means the watch actions are never executed when the watch is triggered. Nevertheless, the watch input is executed. This condition is used for testing. There are no attributes to specify for the `never` condition.
+```
+{
+  "never" : {}
+}
+```
+
 #### Complex conditions are provided as modules _(anomaly, range, etc)_
 
 A. Static detection
