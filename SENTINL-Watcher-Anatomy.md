@@ -124,19 +124,19 @@ Options
     <th>Description</th>
   </tr>
   <tr>
-    <td><array path></td>
+    <td>array.path</td>
     <td>The path to the array in the execution context, specified in dot notation</td>
   </tr>
   <tr>
-    <td><array path>.path</td>
+    <td>array.path.path</td>
     <td>The path to the field in each array element that you want to evaluate</td>
   </tr>
   <tr>
-    <td><array path>.<operator>.quantifier</td>
-    <td>How many matches are required for the comparison to evaluate to true: **some** or **all**. Defaults to some, there must be at least one match. If the array is empty, the comparison evaluates to true if the quantifier is set to all and false if the quantifier is set to some</td>
+    <td>array.path.operator.quantifier</td>
+    <td>How many matches are required for the comparison to evaluate to true: `some` or `all`. Defaults to `some`, there must be at least one match. If the array is empty, the comparison evaluates to false</td>
   </tr>
   <tr>
-    <td><array path>.<operator>.value</td>
+    <td>array.path.operator.value</td>
     <td>The value to compare against</td>
   </tr>
 </table>
