@@ -53,6 +53,9 @@ fully supports the Siren Join capabilities out of the box.
 ### Condition
 The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. 
 
+* On `true` condition, the pipeline will proceed further.
+* On `false` condition, the pipeline will stop (no action will be executed) until its next invocation.
+
 #### Never condition
 Use the `never `condition to set the condition to `false`. This means the watch actions are never executed when the watch is triggered. Nevertheless, the watch input is executed. This condition is used for testing. There are no attributes to specify for the `never` condition.
 ```
@@ -151,7 +154,7 @@ condition: {
 }
 ```
 
-Also it can be as complex as an aggregation parser to filter buckets.
+Also, it can be as complex as an aggregation parser to filter buckets.
 ```
 condition: {
   "script": {
@@ -160,7 +163,8 @@ condition: {
 }
 ```
 
-#### Complex conditions are provided as modules _(anomaly, range, etc)_
+#### Anomaly detection
+Simple anomaly finder based on the [three-sigma rule of thumb](https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule).
 
 A. Static detection
 ```
@@ -194,14 +198,15 @@ B. Dynamic detection
 }
 ```
 
-B. Range detection
+#### Range filtering
+Use for getting documents which have a value in between some values. For example, get only the documents which have values from 45 to 155 inside `Amount` field.
 ```
 {
   "script": {
     "script": "payload.hits.total > 0"
   },
   "range": {
-    "field_to_check": "fieldName",
+    "field_to_check": "Amount",
     "min": 50,
     "max": 150,
     "tolerance": 5
@@ -209,8 +214,6 @@ B. Range detection
 }
 ```
 
-* On true condition, the pipeline will proceed further.
-* On false condition, the pipeline will stop until its next invocation.
 
 ----------
 
