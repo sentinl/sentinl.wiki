@@ -51,15 +51,19 @@ fully supports the Siren Join capabilities out of the box.
 ----------
 
 ### Condition
-The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. Conditions can be as simple as a javascript function expecting a boolean condition, counter or as complex as an aggs climber. 
+The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. 
 
+All the following options should be defined inside watcher `condition` property.
 ```
+{
+  "_source": {
     "condition": {
-      "script": {
-        "script": "payload.hits.total > 100"
-      }
+      // condition properties
     }
+  }
+}
 ```
+
 #### Never condition
 Use the `never `condition to set the condition to `false`. This means the watch actions are never executed when the watch is triggered. Nevertheless, the watch input is executed. This condition is used for testing. There are no attributes to specify for the `never` condition.
 ```
@@ -109,6 +113,16 @@ Comparison operators (apply to numeric, string and date)
     <td>Returns true when the resolved value is less/equal than/to the given one</td>
   </tr>
 </table>
+
+#### Script condition
+A condition that evaluates a script. The scripting language is **JavaScript**. Can be as simple as a function expecting a boolean condition, counter or as complex as an aggregation parser. 
+```
+{
+  "script": {
+    "script": "payload.hits.total > 100"
+  }
+}
+```
 
 #### Complex conditions are provided as modules _(anomaly, range, etc)_
 
