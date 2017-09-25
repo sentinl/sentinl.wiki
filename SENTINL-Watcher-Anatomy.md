@@ -103,6 +103,44 @@ Comparison operators (apply to numeric, string and date)
   </tr>
 </table>
 
+#### Array compare condition
+Use `array_compare` to compare an array of values. For example, the following array_compare condition returns `true` if there is at least one bucket in the aggregation that has a `doc_count` greater than or equal to 25:
+```
+"condition": {
+  "array_compare": {
+    "payload.aggregations.top_amounts.buckets" : { 
+      "path": "doc_count" ,
+      "gte": { 
+        "value": 25, 
+      }
+    }
+  }
+}
+```
+Options
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><array path></td>
+    <td>The path to the array in the execution context, specified in dot notation</td>
+  </tr>
+  <tr>
+    <td><array path>.path</td>
+    <td>The path to the field in each array element that you want to evaluate</td>
+  </tr>
+  <tr>
+    <td><array path>.<operator>.quantifier</td>
+    <td>How many matches are required for the comparison to evaluate to true: **some** or **all**. Defaults to some, there must be at least one match. If the array is empty, the comparison evaluates to true if the quantifier is set to all and false if the quantifier is set to some</td>
+  </tr>
+  <tr>
+    <td><array path>.<operator>.value</td>
+    <td>The value to compare against</td>
+  </tr>
+</table>
+
 #### Script condition
 A condition that evaluates a script. The scripting language is **JavaScript**. Can be as simple as a function expecting a boolean condition or counter. 
 ```
