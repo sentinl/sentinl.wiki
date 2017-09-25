@@ -1,4 +1,7 @@
-# No alert emails
+# SENTINL Troubleshooting
+This page offers some common problem-solution pairs, dedicated to both new and existing users.
+
+### No alert emails
 Basic config, kibana.yml:
 ```
 logging.verbose: true
