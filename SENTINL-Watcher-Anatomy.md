@@ -53,21 +53,10 @@ fully supports the Siren Join capabilities out of the box.
 ### Condition
 The condition block is the “entry gate” into the processing pipeline of a Watcher and determines its triggered status. 
 
-All the following options should be defined inside watcher `condition` property.
-```
-{
-  "_source": {
-    "condition": {
-      // condition properties
-    }
-  }
-}
-```
-
 #### Never condition
 Use the `never `condition to set the condition to `false`. This means the watch actions are never executed when the watch is triggered. Nevertheless, the watch input is executed. This condition is used for testing. There are no attributes to specify for the `never` condition.
 ```
-{
+condition: {
   "never" : {}
 }
 ```
@@ -75,7 +64,7 @@ Use the `never `condition to set the condition to `false`. This means the watch 
 #### Compare condition
 Use the `compare` condition to perform a simple comparison against a value in the watch payload. 
 ```
-{
+condition: {
   "compare" : {
     "payload.hits.total" : { 
       "gte" : 5 
@@ -115,11 +104,20 @@ Comparison operators (apply to numeric, string and date)
 </table>
 
 #### Script condition
-A condition that evaluates a script. The scripting language is **JavaScript**. Can be as simple as a function expecting a boolean condition, counter or as complex as an aggregation parser. 
+A condition that evaluates a script. The scripting language is **JavaScript**. Can be as simple as a function expecting a boolean condition or counter. 
 ```
-{
+condition: {
   "script": {
     "script": "payload.hits.total > 100"
+  }
+}
+```
+
+Also it can be as complex as an aggregation parser to filter buckets.
+```
+condition: {
+  "script": {
+    "script": "payload.newlist=[];var match=false;var threshold=10;var start_level=2;var finish_level=3;var first=payload.aggregations[start_level.toString()];function loop_on_buckets(element,start,finish,upper_key){element.filter(function(obj){return obj.key;}).forEach( function ( bucket ) { if (start == finish - 1) { if (bucket.doc_count >= threshold) { match=true;payload.newlist.push({line: upper_key + bucket.key + ' ' + bucket.doc_count}); } } else { loop_on_buckets(bucket[start + 1].buckets, start + 1, finish, upper_key + ' ' + bucket.key); } }); } var upper_key = ''; loop_on_buckets(first.buckets, start_level, finish_level, upper_key);match;"
   }
 }
 ```
