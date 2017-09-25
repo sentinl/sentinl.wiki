@@ -218,7 +218,35 @@ Use for getting documents which have a value in between some values. For example
 ----------
 
 ### Transform
-A Transform processes and changes the payload in the watch execution context to prepare it for the watch actions.
+A transform processes and changes the payload in the watch execution context to prepare it for the watch actions. No actions executed in case if the payload is empty after transform processing.
+
+#### Search transform
+A transform that executes a search on the cluster and replaces the current payload in the watch execution context with the returned search response.
+```
+"transform": {
+  "search": {
+    "request": {
+      "index": [
+        "credit_card"
+      ],
+      "body": {
+        "size": 300,
+        "query": {
+          "bool": {
+            "must": [
+              {
+                "match": {
+                  "Class": 1
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
 
 #### Script transform
 A transform that executes a script (JavaScript) on the current payload and replaces it with a newly generated one. 
@@ -247,8 +275,43 @@ Filter aggregation buckets:
 }
 ```
 
-The script expects a boolean condition to trigger actions.<br>
-A false condition can be forced to stop the execution.
+#### Chain transform
+A transform that executes an ordered list of configured transforms in a chain, where the output of one transform serves as the input of the next transform in the chain.
+```
+"transform": {
+  "chain": [
+    {
+      "search": {
+        "request": {
+          "index": [
+            "credit_card"
+          ],
+          "body": {
+            "size": 300,
+            "query": {
+              "bool": {
+                "must": [
+                  {
+                    "match": {
+                      "Class": 1
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      script: {
+        script: "payload.hits.total > 100"
+      }
+    }
+  ]
+}
+```
+
 
 ----------
 
