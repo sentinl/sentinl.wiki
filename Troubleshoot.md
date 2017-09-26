@@ -4,6 +4,26 @@ This page offers some common problem-solution pairs, dedicated to both new and e
 W.I.P - Make sure you also check the [SENTINL FAQ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-FAQ)
 
 ----------
+### Debug Sentinl
+Please ensure you have the following options in kibana.yml:
+```
+# Enables you specify a file where Kibi stores log output.
+logging.dest: stdout
+
+# Set the value of this setting to true to suppress all logging output.
+logging.silent: false
+
+# Set the value of this setting to true to suppress all logging output other than error messages.
+logging.quiet: false
+
+# Set the value of this setting to true to log all events, including system usage information
+# and all requests.
+logging.verbose: true
+``` 
+For example, correct stdout (from Kibana start till watcher execution) is https://gist.github.com/sergibondarenko/6f4e69a836217501b16f1fb8b74e3922
+Notice, all messages which have `Sentinl` in its status are messages related to Sentinl. 
+
+----------
 ### No alert emails
 Basic config, kibana.yml:
 ```
