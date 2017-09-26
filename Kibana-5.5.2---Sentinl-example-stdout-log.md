@@ -1,3 +1,4 @@
+```
 trex@beast-cave:~/dev/kibi/kibana$ npm start
 
 > kibana@5.5.2 start /home/trex/dev/kibi/kibana
@@ -254,3 +255,4 @@ server    log   [13:20:00.575] [info][status][Sentinl] Alarm stored successfully
 server    log   [13:20:01.416] [debug][plugin] Checking Elasticsearch version
 server    ops   [13:20:02.923]  memory: 97.3MB uptime: 0:00:22 load: [2.27 1.73 1.57] delay: 0.196
 server    log   [13:20:03.261] [debug][status][Sentinl][scheduler] Non-Executing Disabled Watch: yccmk929mma-zbzolg4b9r-9vdj0k4hxv9
+```
