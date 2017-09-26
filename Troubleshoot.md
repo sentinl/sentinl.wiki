@@ -20,7 +20,7 @@ logging.quiet: false
 # and all requests.
 logging.verbose: true
 ``` 
-For example, correct stdout (from Kibana start till watcher execution) is https://gist.github.com/sergibondarenko/6f4e69a836217501b16f1fb8b74e3922
+For example, correct stdout (from Kibana start till watcher execution) is https://github.com/sirensolutions/sentinl/wiki/Kibana-5.5.2---Sentinl-example-stdout-log
 Notice, all messages which have `Sentinl` in its status are messages related to Sentinl. 
 
 ----------
