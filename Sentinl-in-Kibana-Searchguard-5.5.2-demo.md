@@ -47,25 +47,24 @@ sg_kibana_server:
 cd elasticsearch
 ./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/search-guard-5/sgconfig/ -ts config/truststore.jks -ks config/kirk.jks -icl -nhnv
 ```
-
 More details are [here](https://github.com/floragunncom/search-guard-docs/blob/master/sgadmin.md#configuring-the-admin-certificate)
 
 
 # Install Search Guard Kibana plugin 
-cd into your Kibana installaton directory
-Execute: 
+- cd into your Kibana installaton directory
+- Execute: 
 ```./bin/kibana-plugin install https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.5.2-4/searchguard-kibana-5.5.2-4.zip
 ```
-Set HTTPS connection for Elasticsearch in `kibana/config/kibana.yml`
+- Set HTTPS connection for Elasticsearch in `kibana/config/kibana.yml`
 ```
 elasticsearch.url: "https://localhost:9200"
 ```
-Se Kibana user and password in `kibana/config/kibana.yml`
+- Set Kibana user and password in `kibana/config/kibana.yml`
 ```
 elasticsearch.username: "kibanaserver"
 elasticsearch.password: "kibanaserver"
 ```
-Disregard validity of SSL certificate
+- Disregard validity of SSL certificate
 ```
 elasticsearch.ssl.verificationMode: 'none'
 ```
