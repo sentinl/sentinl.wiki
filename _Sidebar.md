@@ -22,4 +22,5 @@
     * [ Nagios NRDP](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ ATLAS Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
+  * [SENTINL+SEARCHGUARD](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo)
 
