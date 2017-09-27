@@ -17,7 +17,7 @@ curl -uadmin:admin -sS -i --insecure -XGET https://localhost:9200/_searchguard/a
 ```
 
 ## Allow Sentinl access
-Allow Sentinl to access to `watcher` and `credit_card` indices in `sg_roles.yml`.
+Allow Sentinl to access `watcher` and `credit_card` indices in `sg_roles.yml`.
 
 ```
 sg_kibana_server:
