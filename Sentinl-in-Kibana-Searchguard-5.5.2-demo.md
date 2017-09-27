@@ -53,7 +53,7 @@ More details are [here](https://github.com/floragunncom/search-guard-docs/blob/m
 
 
 # Install Search Guard Kibana plugin 
-- cd into your Kibana installaton directory
+- `cd` into `kibana` folder
 - Execute: 
 ```
 ./bin/kibana-plugin install https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.5.2-4/searchguard-kibana-5.5.2-4.zip
@@ -67,7 +67,7 @@ elasticsearch.url: "https://localhost:9200"
 elasticsearch.username: "kibanaserver"
 elasticsearch.password: "kibanaserver"
 ```
-- Disregard validity of SSL certificate
+- Disregard validity of SSL certificate in `kibana/config/kibana.yml`
 ```
 elasticsearch.ssl.verificationMode: 'none'
 ```
