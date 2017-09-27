@@ -64,7 +64,7 @@ When using ```readonlyRest```, the following SENTINL exceptions should be added 
 
 
 ##### Q: How can I use SENTINL with SearchGuard authentication?
-Here's an example provided by our Community to use SENTINL + SearchGuard
+Here's an example provided by our Community to use SENTINL + SearchGuard. [Full demo configuration](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo).
 
 1. Edit the `sg_kibana_server` role in sg_roles.yml:
 ```
