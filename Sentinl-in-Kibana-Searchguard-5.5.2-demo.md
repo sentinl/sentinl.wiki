@@ -41,10 +41,12 @@ sg_kibana_server:
     'credit_card':
       '*':
        - indices:data/read/search
+```
 
 ## Apply Search Guard configuration
+- `cd` in `elasticsearch`
+- Execute
 ```
-cd elasticsearch
 ./plugins/search-guard-5/tools/sgadmin.sh -cd plugins/search-guard-5/sgconfig/ -ts config/truststore.jks -ks config/kirk.jks -icl -nhnv
 ```
 More details are [here](https://github.com/floragunncom/search-guard-docs/blob/master/sgadmin.md#configuring-the-admin-certificate)
@@ -53,7 +55,8 @@ More details are [here](https://github.com/floragunncom/search-guard-docs/blob/m
 # Install Search Guard Kibana plugin 
 - cd into your Kibana installaton directory
 - Execute: 
-```./bin/kibana-plugin install https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.5.2-4/searchguard-kibana-5.5.2-4.zip
+```
+./bin/kibana-plugin install https://github.com/floragunncom/search-guard-kibana-plugin/releases/download/v5.5.2-4/searchguard-kibana-5.5.2-4.zip
 ```
 - Set HTTPS connection for Elasticsearch in `kibana/config/kibana.yml`
 ```
