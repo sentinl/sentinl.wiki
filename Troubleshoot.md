@@ -43,7 +43,7 @@ Check your server using some email client, for example `mailx`:
 mailx -S smtp=<smtp-server-address> -r <from-address> -s <subject> -v <to-address> < body.txt
 ```  
 ----------
-### Security exception while using Seaarch Guard
+### Security exception while using Search Guard
 For example, this message
 ```
 p-f45016r31z8-yok6hzhmmii: [security_exception] no permissions for indices:data/read/search :: {\"path\":\"/logstash-2017.09.22/_search\"    ,\"query\":{},\"body\":\"{}\",\"statusCode\":403,\"response\":\"{\\\"error\\\":{\\\"root_cause\\\":[{\\\"type\\\":\\\"security_exception\    \\",\\\"reason\\\":\\\"no permissions for indices:data/read/search\\\"}],\\\"type\\\":\\\"security_exception\\\",\\\"reason\\\":\\\"no pe    rmissions for indices:data/read/search\\\"},\\\"status\\\":403}\"}"}
