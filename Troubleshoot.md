@@ -4,6 +4,14 @@ This page offers some common problem-solution pairs, dedicated to both new and e
 W.I.P - Make sure you also check the [SENTINL FAQ](https://github.com/sirensolutions/sentinl/wiki/SENTINL-FAQ)
 
 ----------
+### Error after Kibana upgrade
+Remove Kibana Webpack bundles and restart Kibana.
+```
+rm -rf kibana/optimize/bundles/*
+```
+Probably you have some old code build there which causes the error. The bundles will be generated again when you start Kibana. 
+
+----------
 ### Debug Sentinl
 Please ensure you have the following options in kibana.yml:
 ```
