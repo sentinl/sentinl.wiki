@@ -56,4 +56,5 @@ Let's do an example. We will take [a credit card dataset](https://www.kaggle.com
 
 As a result, we have an email with a list of anomaly transactions.
 
+
 Also, the list of anomalies was indexed in today's alert index `watcher_alarms-{year-month-date}`.
