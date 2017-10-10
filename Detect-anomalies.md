@@ -42,7 +42,7 @@ Let's do an example. We will take [a credit card dataset](https://www.kaggle.com
 }
 ```
 
-4. In `Action` tab create `email html` action. In `Body HTML field` render all the anomalies you have in the `payload.anomaly` using [mustach syntax](https://www.npmjs.com/package/mustache#usage).
+4. In `Action` tab create `email html` action. In `Body HTML field` render all the anomalies you have in the `payload.anomaly` using [mustache syntax](https://www.npmjs.com/package/mustache#usage).
 ```
 <h1 style="background-color:DodgerBlue;color:white;padding:5px">Anomalies</h1>
 <div style="background-color:Tomato;color:white;padding:5px">
