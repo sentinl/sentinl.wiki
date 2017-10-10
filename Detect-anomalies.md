@@ -55,6 +55,7 @@ Let's do an example. We will take [a credit card dataset](https://www.kaggle.com
 ```
 
 As a result, we have an email with a list of anomaly transactions.
-![](https://drive.google.com/open?id=0B7BQgrGWxNZSVHVsY2xpcVJaQ3M)
+![](https://user-images.githubusercontent.com/5389745/31390120-5299f1bc-add3-11e7-9ccb-1bb967962acc.png)
 
 Also, the list of anomalies was indexed in today's alert index `watcher_alarms-{year-month-date}`.
+![](https://user-images.githubusercontent.com/5389745/31390138-5ece093c-add3-11e7-9790-6255dcb6fc99.png)
