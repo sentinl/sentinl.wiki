@@ -1,4 +1,4 @@
-The SENTINL anomaly detection mechanism is based on [the three-sigma rule of thumb](https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule). In short, anomalies are the values which lie outside a band around the mean in a normal distribution with a width of two, four and six standard deviations (68.27%, 95.45% and 99.73%).
+The [SENTINL anomaly detection](https://github.com/sirensolutions/sentinl/wiki/SENTINL-Watcher-Anatomy#anomaly-detection) mechanism is based on [the three-sigma rule of thumb](https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule). In short, anomalies are the values which lie outside a band around the mean in a normal distribution with a width of two, four and six standard deviations (68.27%, 95.45% and 99.73%).
 
 Let's do an example. We will take [a credit card dataset](https://www.kaggle.com/dalpozz/creditcardfraud).
  
