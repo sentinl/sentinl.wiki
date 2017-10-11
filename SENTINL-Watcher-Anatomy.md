@@ -166,7 +166,19 @@ condition: {
 #### Anomaly detection
 Simple anomaly finder based on the [three-sigma rule of thumb](https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule).
 
-A. Static detection
+A. Dynamic detection of outliers/peaks/drops
+```
+{
+  "script": {
+    "script": "payload.hits.total > 0"
+  },
+  "anomaly": {
+    "field_to_check": "fieldName"
+  }
+}
+```
+
+B. Static detection for known ranges/interrupts
 ```
 {
   "script": {
@@ -186,17 +198,7 @@ A. Static detection
 }
 ```
 
-B. Dynamic detection
-```
-{
-  "script": {
-    "script": "payload.hits.total > 0"
-  },
-  "anomaly": {
-    "field_to_check": "fieldName"
-  }
-}
-```
+
 
 #### Range filtering
 Use for getting documents which have a value in between some values. For example, get only the documents which have values from 45 to 155 inside `Amount` field.
