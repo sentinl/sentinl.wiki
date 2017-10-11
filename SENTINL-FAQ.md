@@ -31,6 +31,12 @@ Sure! Just set watcher parameter ```_source.disable: true``` and SENTINL will by
 
 ---
 
+##### Q: How many concurrent watcher can SENTINL handle?
+Sentinl relies on Elasticsearch search thread pool. By default, it is 1000 concurrent requests (if server hardware is powerful enough), also this value can be configured. Thus theoretically, by default, we can support 1000 watchers running at the same time.
+
+---
+
+
 ##### Q: Watchers are not running in my timezone - Why?
 SENTINL uses the UTC timezone internally to execute schedule - While rolling watchers are not effected _(every x minutes)_ UTC timezone will be used for absolute timed executions. Future versions will allow adapting to localTimezone of the server executing Kibana/Kibi.
 
