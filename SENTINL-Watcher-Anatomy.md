@@ -26,6 +26,10 @@ simple text expressions using the NodeJS later module.
 
 ![image](https://user-images.githubusercontent.com/1423657/30432066-cce5edf4-9960-11e7-8269-a3f696441308.png)
 
+Interval exceptions can also be defined as follows:
+```
+every 2 hours except after 20th hour
+```
 ----------
 
 ### Input Query
