@@ -28,13 +28,18 @@ sentinl:
 ```yaml
 sentinl:
   es:
+    host: localhost
+    port: 9200
     timefield: '@timestamp'
     default_index: watcher
-    type: watch
+    type: sentinl-watcher
     alarm_index: watcher_alarms
+    alarm_type: sentinl-alarm
+    script_type: sentinl-script
   sentinl:
     history: 20
     results: 50
+    scriptResults: 50
   settings:
     email:
       active: false
@@ -58,6 +63,8 @@ sentinl:
     report:
       active: false
       tmp_path: /tmp/
+      search_guard: false,
+      simple_authentication: false,
     pushapps:
       active: false
       api_key: '<pushapps API Key>'  
