@@ -1,6 +1,5 @@
 [SENTINL Wiki](https://github.com/elasticfence/kaae/wiki)
 ---
-* [ Troubleshoot ](https://github.com/sirensolutions/sentinl/wiki/Troubleshoot)
 * [ Introduction](https://github.com/elasticfence/kaae/wiki/SENTINL-Introduction)
      * [ Installation](https://github.com/elasticfence/kaae/wiki/SENTINL-Installation)
      * [ Config Example](https://github.com/elasticfence/kaae/wiki/SENTINL-Config-Example)
@@ -21,6 +20,7 @@
     * [ Beginners Tutorial](https://github.com/elasticfence/kaae/wiki/SENTINL-Tutorial)
     * [ Nagios NRDP](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ ATLAS Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
+* [ Troubleshooting ](https://github.com/sirensolutions/sentinl/wiki/Troubleshoot)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
   * [+SEARCHGUARD](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo)
 
