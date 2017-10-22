@@ -9,7 +9,7 @@
 
 **SENTINL** is also designed to simplify the process of creating and managing alerts and reports in Kibi/Kibana via its integrated  App and Spy integration.
 
-<img src="http://i.imgur.com/Pj1usin.gif" />
+<img src="https://camo.githubusercontent.com/d856ce1587103e465496b8b70413e1bc67b21be0/687474703a2f2f692e696d6775722e636f6d2f50734e734169792e706e67" />
 
 ---
 
