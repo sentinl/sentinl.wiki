@@ -6,7 +6,7 @@
 The ```execute``` API forces the execution of an existing or saved SENTINL watch outside of its triggering logic, or to simulate the watch execution during development.
 
 #### Requirements
-For CURL usage, Kibi/Kibana yml options should include ```server.xsrf.disableProtection: true```
+For CURL usage, Kibi/Kibana options should include ```server.xsrf.disableProtection: true```
 
 #### Usage
 The following examples assume an existing Watcher with id ```yccmk929mma-zbzolg4b9r-9vdj0k4hxv9``` exists. 
