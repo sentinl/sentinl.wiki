@@ -386,5 +386,4 @@ A dedicated page is available with supported [Actions](https://github.com/sirens
 }
 ```
 
-[More Examples](https://github.com/sirensolutions/sentinl/wiki/KAAE-Watcher-Examples)
 
