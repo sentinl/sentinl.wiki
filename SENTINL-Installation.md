@@ -42,9 +42,9 @@ https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5
 
 #### Developer mode
 
-1. Clone Sentinl repo `git clone https://github.com/sirensolutions/sentinl.git`
-2. Go in Sentinl folder `cd sentinl` 
-3. Ensure you have correct Node.js version to run your Kibana `cat kibana/.node_version`
+1. Ensure you have correct Node.js version to run your Kibana `cat kibana/.node_version`
+2. Clone Sentinl repo `git clone https://github.com/sirensolutions/sentinl.git`
+3. Go in Sentinl folder `cd sentinl` 
 4. Install packages `npm install`
 5. Look at the available branches `git branch`
 6. Find a branch which matches your Kibana version, for example `branch-5.6`
