@@ -44,6 +44,24 @@ sentinl:
         key: 'b9726b04608ac48ecb0b6918214ade54'
         iv_length: 16
 ```
+```
+sentinl:
+  settings:
+    authentication:
+      enabled: true 
+      mode: 'basic'
+      https: true
+      admin_username: 'sentinl'
+      admin_sha: '6859a748bc07b49ae761f5734db66848' 
+      user_index: 'sentinl_users'
+      user_type: 'user' 
+      verify_certificate: false
+      path_to_pem: '/home/kibi/.pem/sentinl.pem'
+      encryption:
+        algorithm: 'aes256'
+        key: 'b9726b04608ac48ecb0b6918214ade54'
+        iv_length: 16
+```
 
 ! Create **admin_sha** string using `sentinl/scripts/encryptPassword.js` script. Inside the script, variable `plainTextPassword`, replace 'admin' with your password.
 
