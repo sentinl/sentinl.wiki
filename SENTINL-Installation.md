@@ -46,7 +46,7 @@ https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5
 2. Clone Sentinl repo `git clone https://github.com/sirensolutions/sentinl.git`
 3. Go in Sentinl folder `cd sentinl` 
 4. Install packages `npm install`
-5. Look at the available branches `git branch`
+5. Look at the available branches `git branch -a`
 6. Find a branch which matches your Kibana version, for example `branch-5.6`
 7. Checkout inside this branch `git checkout branch-5.6`
 8. Install Sentinl and live sync code changes `gulp dev --kibanahomepath=/path/to/kibana`
