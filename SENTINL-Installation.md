@@ -33,12 +33,11 @@ There are two modes for Sentinl install
 #### User mode
 1. Look at the [Sentinl releases](https://github.com/sirensolutions/sentinl/releases), find a release which matches your Kibana version, find .zip package which matches Kibana subversion and copy its URL. For example
 https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5.6.5.zip
-
-2. Install Sentinl 
+2. Go in Kibana `cd kibana`
+3. Install Sentinl 
 ```
 ./bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5.6.5.zip
 ```
-3. Go in Kibana `cd kibana`
 4. Start Kibana `./bin/kibana`
 
 #### Developer mode
