@@ -28,20 +28,32 @@ cd sentinl && npm install && npm run package
 
 --------------
 ## Kibana 5.x
-#### Snapshot Plugin Install
+There are two modes for Sentinl install
 
-Browse to our [releases](https://github.com/sirensolutions/sentinl/releases) and choose the relevant version, ie: ```tag-5.3.2``` to use for installing the plugin:
+#### User mode
+1. Look at the [Sentinl releases](https://github.com/sirensolutions/sentinl/releases), find a release which matches your Kibana version, find .zip package which matches Kibana subversion and copy its URL. For example
+https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5.6.5.zip
 
+2. Install Sentinl 
 ```
-/usr/share/kibana/bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.3.2/sentinl.zip
+./bin/kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5.6.5.zip
 ```
+3. Go in Kibana `cd kibana`
+4. Start Kibana `./bin/kibana`
 
-#### Dev Plugin Install
-```
-git clone https://github.com/sirensolutions/sentinl
-cd sentinl && npm install && gulp package
-/usr/share/kibana/bin/kibana plugin --install sentinl -u file://`pwd`/target/gulp/sentinl.zip
-```
+#### Developer mode
+
+1. Clone Sentinl repo `git clone https://github.com/sirensolutions/sentinl.git`
+2. Go in Sentinl folder `cd sentinl` 
+3. Ensure you have correct Node.js version to run your Kibana `cat kibana/.node_version`
+4. Install packages `npm install`
+5. Look at the available branches `git branch`
+6. Find a branch which matches your Kibana version, for example `branch-5.6`
+7. Checkout inside this branch `git checkout branch-5.6`
+8. Install Sentinl and live sync code changes `gulp dev --kibanahomepath=/path/to/kibana`
+9. Open a new terminal, bash session etc.
+10. Go in Kibana `cd kibana`
+11. Start Kibana `npm start`
 
 ----------
 
