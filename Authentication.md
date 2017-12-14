@@ -45,6 +45,8 @@ sentinl:
         iv_length: 16
 ```
 
-Where `admin_username` is Sentinl system user and should be added in Search Guard. Create `admin_sha` string using `sentinl/scripts/encryptPassword.js` script. For this, edit variable `plainTextPassword` value, replacing 'admin' with your password. The index defined by `user_index` holds user documents, each one with username and sha hash. Set `verify_certificate` to `false` while using a self-signed certificate. Also, you can change password hashing complexity tunning options inside `encryption`.
+Where `admin_username` is Sentinl system user which should be added manualy in Search Guard. Create admin password hash `admin_sha` using `sentinl/scripts/encryptPassword.js` script. For this, edit variable `plainTextPassword` value, replacing 'admin' with your password. Copy the generated hash and paste as the `admin_sha` value. 
 
-Finally, the credentials are inserted into `username` and `password` input fields in the General tab of the watcher UI editor. Note, these fields are visible only when the impersonation authentication type is `enabled: true`. 
+The index defined by `user_index` holds user documents, each one with username and sha hash. Set `verify_certificate` to `false` while using a self-signed certificate. Also, you can change password hashing complexity tunning options inside `encryption`. [Node.js crypto library](https://nodejs.org/api/crypto.html) is used to hash and unhash user password.
+
+Finally, insert the credentials into `username` and `password` input fields in the General tab of the watcher UI editor. Note, these fields are visible only when the impersonation authentication type is `enabled: true`. 
