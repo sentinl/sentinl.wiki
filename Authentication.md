@@ -31,24 +31,6 @@ sentinl:
   settings:
     authentication:
       enabled: true 
-      mode: 'basic'  # for now only 'basic' mode exists
-      https: true,
-      admin_username: 'sentinl'  # user to execute system level operations
-      admin_sha: '6859a748bc07b49ae761f5734db66848' 
-      user_index 'sentinl_users'  # index where watcher user/password saved
-      user_type: 'user' 
-      verify_certificate: false
-      path_to_pem: '/home/kibi/.pem/sentinl.pem'  # put path to .pem, to verify HTTPS certificate
-      encryption: # this used to encrypt wather password
-        algorithm: 'aes256',
-        key: 'b9726b04608ac48ecb0b6918214ade54'
-        iv_length: 16
-```
-```
-sentinl:
-  settings:
-    authentication:
-      enabled: true 
       mode: 'basic'
       https: true
       admin_username: 'sentinl'
@@ -63,6 +45,6 @@ sentinl:
         iv_length: 16
 ```
 
-! Create **admin_sha** string using `sentinl/scripts/encryptPassword.js` script. Inside the script, variable `plainTextPassword`, replace 'admin' with your password.
+Where `admin_username` is Sentinl system user and should be added in Search Guard. Create `admin_sha` string using `sentinl/scripts/encryptPassword.js` script. For this, edit variable `plainTextPassword` value, replacing 'admin' with your password. The index defined by `user_index` holds user documents, each one with username and sha hash. Set `verify_certificate` to `false` while using a self-signed certificate. Also, you can change password hashing complexity tunning options inside `encryption`.
 
 Finally, the credentials are inserted into `username` and `password` input fields in the General tab of the watcher UI editor. Note, these fields are visible only when the impersonation authentication type is `enabled: true`. 
