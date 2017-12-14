@@ -1,4 +1,4 @@
-Sentinl with Kibana 5.5.2 + Searchguard 5.5.2 demo
+Sentinl with Kibana 5.5.2 + Search Guard 5.5.2 demo
 
 **ATTENTION!** In a production environment, you should use unique passwords and valid trusted certificates. Read more about this in [Search Guard documentation](http://floragunncom.github.io/search-guard-docs/).
 
