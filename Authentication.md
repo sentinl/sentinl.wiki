@@ -1,5 +1,7 @@
 Sentinl supports authentication via [Search Guard](https://github.com/floragunncom/search-guard). There are several options available.
 
+# Authenticate search request
+
 **Kibana**
 
 1. Authenticate Sentinl via single user - `sg_kibana_server`. Look this [example.](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo)
@@ -52,3 +54,5 @@ The index defined by `user_index` holds user documents, each one with username a
 Finally, insert the user credentials into `username` and `password` input fields in the General tab of the watcher UI editor. 
 ![screenshot from 2017-12-14 15-52-04](https://user-images.githubusercontent.com/5389745/33998197-20f662b6-e0e7-11e7-8201-d22ec9937960.png)
 Note, these fields are visible only when the impersonation authentication type is `enabled: true`. The fields are one-way only, you can insert credentials but you don't see them. This was done to prevent other Sentinl admins to see the credentials set by you.  
+
+# Authenticate report
