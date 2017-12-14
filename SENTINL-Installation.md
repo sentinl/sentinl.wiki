@@ -49,10 +49,11 @@ https://github.com/sirensolutions/sentinl/releases/download/tag-5.6.2/sentinl-v5
 5. Look at the available branches `git branch -a`
 6. Find a branch which matches your Kibana version, for example `branch-5.6`
 7. Checkout inside this branch `git checkout branch-5.6`
-8. Install Sentinl and live sync code changes `gulp dev --kibanahomepath=/path/to/kibana`
-9. Open a new terminal, bash session etc.
-10. Go in Kibana `cd kibana`
-11. Start Kibana `npm start`
+8. Ensure you have a subversion which matches Kibana subversion `grep version package.json`. Correct the subversion in `package.json` to match the Kibana subversion. For example, you should have `5.6.5` there if Kibana is `5.6.5`. 
+9. Install Sentinl and leave gulp working to live sync code changes `gulp dev --kibanahomepath=/path/to/kibana`
+10. Open a new terminal, bash session etc.
+11. Go in Kibana `cd kibana`
+12. Start Kibana `npm start`
 
 ----------
 
