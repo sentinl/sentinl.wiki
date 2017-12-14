@@ -1,4 +1,25 @@
-**For now it works only with** [Search Guard](https://github.com/floragunncom/search-guard).
+Sentinl supports authentication via [Search Guard](https://github.com/floragunncom/search-guard).
+
+**Kibana + Search Guard**
+
+1. Authenticate Sentinl via single user - `sg_kibana_server`. Look this [example.](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo)
+
+**Siren Platform (former Kibi) + SearchGuard**
+
+2. Authenticate Sentinl via single user - default `sentinl` from Access Controll app. For example, default kibi.yml:
+```
+# Access Control configuration
+kibi_access_control:
+  enabled: true
+  cookie:
+    password: "12345678123456781234567812345678"
+  admin_role: kibiadmin
+  sentinl:
+    elasticsearch:
+      username: sentinl
+      password: password
+...
+```
 
 Since Sentinl v5 there is `authentication` option. Use it to authenticate watchers if authentication required by Elasticsearch. Every watcher can have a separate user/password to access certain indexes. Every watcher password is encrypted. The level of access should be defined by Elasticsearch access control plugin, [Search Guard](https://github.com/floragunncom/search-guard).
 
