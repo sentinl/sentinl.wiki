@@ -23,7 +23,7 @@ kibi_access_control:
 
 **Kibana or Siren Platform**
 
-Also, there is a possibility to create multiple credentials and assign these credentials to watchers, one credential per watcher. It is called impersonation. The credentials should be created in Search Guard and the required permissions should be assigned.
+Also, there is a possibility to create multiple credentials and assign these credentials to watchers, one credential per watcher. Thus authenticating each watcher separately. It is called impersonation. The credentials should be created in Search Guard and the required permissions should be assigned.
 
 Then, put the following configuration inside kibana.yml
 ```
@@ -49,4 +49,6 @@ Where `admin_username` is Sentinl system user which should be added manualy in S
 
 The index defined by `user_index` holds user documents, each one with username and sha hash. Set `verify_certificate` to `false` while using a self-signed certificate. Also, you can change password hashing complexity tunning options inside `encryption`. [Node.js crypto library](https://nodejs.org/api/crypto.html) is used to hash and unhash user password.
 
-Finally, insert the credentials into `username` and `password` input fields in the General tab of the watcher UI editor. Note, these fields are visible only when the impersonation authentication type is `enabled: true`. Also, the fields are one-way only, you can insert credentials but you don't see them. This was done to prevent other Sentinl admins to see your credentials.  
+Finally, insert the credentials into `username` and `password` input fields in the General tab of the watcher UI editor. 
+![screenshot from 2017-12-14 15-52-04](https://user-images.githubusercontent.com/5389745/33998197-20f662b6-e0e7-11e7-8201-d22ec9937960.png)
+Note, these fields are visible only when the impersonation authentication type is `enabled: true`. Also, the fields are one-way only, you can insert credentials but you don't see them. This was done to prevent other Sentinl admins to see your credentials.  
