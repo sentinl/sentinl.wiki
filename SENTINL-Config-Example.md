@@ -63,8 +63,8 @@ sentinl:
     report:
       active: false
       tmp_path: /tmp/
-      search_guard: false,
-      simple_authentication: false,
+      search_guard: false
+      simple_authentication: false
     pushapps:
       active: false
       api_key: '<pushapps API Key>'  
