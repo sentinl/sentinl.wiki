@@ -22,5 +22,5 @@
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/SENTINL-SPY-Plugin)
 * [ Troubleshooting ](https://github.com/sirensolutions/sentinl/wiki/Troubleshoot)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
-  * [+SEARCHGUARD](https://github.com/sirensolutions/sentinl/wiki/Sentinl-in-Kibana-Searchguard-5.5.2-demo)
+  * [+SEARCHGUARD](http://docs.search-guard.com/latest/search-guard-sentinl)
 
