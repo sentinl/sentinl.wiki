@@ -1,4 +1,4 @@
-# SENTINL Annotations
+### SENTINL Annotations
 
 *SENTINL* Alerts and Detections can be superimposed over visualizations widgets using the `Annotations` feature in Kibana 5.5+ revealing points of contact and indicators in real-time. The familiar `mustache` syntax is utilized to render row elements from the alert based on case requirements.
 
