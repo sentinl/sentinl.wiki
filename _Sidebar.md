@@ -19,6 +19,7 @@
     * [ Nagios NRDP](https://github.com/elasticfence/kaae/wiki/SENTINL-Random-Examples)
     * [ ATLAS Tutorial](https://github.com/sirensolutions/sentinl/wiki/Statistical-Anomaly-Detector)
 * [ SENTINL Alerts in Kibana](https://github.com/elasticfence/kaae/wiki/SENTINL-Alerts-in-Dashboard)
+* [ SENTINL Alerts Annotations](https://github.com/elasticfence/kaae/wiki/SENTINL-Annotations)
 * [ SENTINL Kibana SPY Plugin](https://github.com/elasticfence/kaae/wiki/SENTINL-SPY-Plugin)
 * [ Troubleshooting ](https://github.com/sirensolutions/sentinl/wiki/Troubleshoot)
 * [F.A.Q.](https://github.com/elasticfence/kaae/wiki/SENTINL-FAQ)
