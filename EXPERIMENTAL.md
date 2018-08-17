@@ -181,6 +181,29 @@ Link to Kable6: https://github.com/lmangani/kibana-kable
 ----------
 
 ### SQL WATCHERS
+Sentinl 6.2+ ships with a _very basic_ SQL query translator to Elastic DSL queries, with the following endpoints:
+
+* /api/sentinl/sql/translate
+* /api/sentinl/sql/execute/{index}
+
+Here's a simple example:
+
+##### SQL Query
+```SELECT id,name FROM shop WHERE shop_id BETWEEN 5 AND 10```
+
+##### SQL Translate Query
+```
+curl -XPOST \
+-H "Content-Type: application/json" \
+-H "Accept: application/json, text/plain, */*" \
+-H "kbn-xsrf: anything" -H "Connection: keep-alive" \
+localhost:5601/api/sentinl/sql/translate \
+-d '{"sql_query": "SELECT id,name FROM shop WHERE shop_id BETWEEN 5 AND 10"}'
+```
+##### Response
+```json
+{"dsl_query":{"query":{"bool":{"must":[],"must_not":[],"filter":[{"range":{"shop_id":{"gte":{"type":"number","value":"5"},"lte":{"type":"number","value":"10"}}}}]}},"aggregations":{"id":{"terms":{"field":"id"},"aggregations":{"name":{"terms":{"field":"name"}}}}}}}
+```
 
 ###### ... to be continued
 
