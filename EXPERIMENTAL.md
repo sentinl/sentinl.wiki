@@ -61,9 +61,9 @@ The latest releases offer an _instant-template_ validation feature, allowing you
 ----------
 
 ### TIMELION WATCHERS
-Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries to generate Alerts? That's right! 
+Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries to generate Alerts? 
 
-All of Timelion's math and aggregation functions are now at your fingertips, with just a few adjustments to handle the format until completely matured, and allowing external datasources such as `InfluxDB` and `Prometheus` natively.
+That's right! All of Timelion's math and aggregation functions are now at your fingertips, with just a few adjustments to handle the format until completely matured, and allowing external datasources such as `InfluxDB` and `Prometheus` natively.
 
 #### Timelion API: Inside the beast
 Timelion speaks `seriesList` internally, mostly used to render its results. We'll use the same series to trigger our alerts. To get a sense of what the Timelion API returns, check this `curl` example:
@@ -174,6 +174,10 @@ Next: bring your own Timelion expressions and test some fancy scenarios!
 
 ### KABLE WATCHERS
 Kable is a close cousin of Timelion and precursor of Canvas, offering an interesting and powerful Document-oriented query language. The `Kable` project has been revived with the latest features for your enjoyment: https://github.com/lmangani/kibana-kable
+
+#### Example Watcher
+Kable's watcher can be tunneled through `Timelion` expressions using the custom function `.kable()`
+
 
 
 
