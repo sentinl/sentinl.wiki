@@ -173,8 +173,9 @@ Next: bring your own Timelion expressions and test some fancy scenarios!
 ----------
 
 ### KABLE WATCHERS
+Kable is a close cousin of Timelion and precursor of Canvas, offering an interesting and powerful Document-oriented query language. The `Kable` project has been revived with the latest features for your enjoyment: https://github.com/lmangani/kibana-kable
 
-Link to Kable6: https://github.com/lmangani/kibana-kable
+
 
 ###### ... to be continued
 
