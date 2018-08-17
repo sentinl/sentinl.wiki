@@ -78,7 +78,7 @@ localhost:5601/api/timelion/run \
 ```
 
 This is the bare data structure our Timelion Watchers will receive back:
-```
+```json
 {
         "type": "seriesList",
         "list": [
@@ -102,7 +102,7 @@ From the Top down:
 * Condition: check if timelion returned any timeseries
 * Transform: compress the timeseries and keep non-null values only + a counter
 * Action: send an email out using `mustache` against the generated payload
-```
+```json
 {
   "trigger": {
     "schedule": {
