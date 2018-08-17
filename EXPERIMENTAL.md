@@ -61,8 +61,11 @@ The latest releases offer an _instant-template_ validation feature, allowing you
 ----------
 
 ### TIMELION WATCHERS
-Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries to generate Alerts? That's right all of Timelion's math functions at your fingertips, with just a few adjustments to handle the format until mature.
-#### Timelion Output
+Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries to generate Alerts? That's right! 
+
+All of Timelion's math and aggregation functions are now at your fingertips, with just a few adjustments to handle the format until completely matured, and allowing external datasources such as `InfluxDB` and `Prometheus` natively.
+
+#### Timelion Output: Inside the beast
 Timelion speaks `seriesList` internally. This is the data structure our Watchers will received back:
 ```
 {
