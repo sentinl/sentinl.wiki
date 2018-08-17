@@ -46,7 +46,7 @@ As you select data and conditions, the preview chart will be populated to sugges
 ![image](https://user-images.githubusercontent.com/1423657/44281332-be198c80-a257-11e8-87bf-b1f86d49b983.png)
 
 ##### Actions
-Once you're happy with your matching rules, select one or more Actions to be executed upon results:
+Once you're happy with your matching rules, select any Action to be executed upon results:
 
 ![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
 
@@ -65,8 +65,19 @@ Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries t
 
 All of Timelion's math and aggregation functions are now at your fingertips, with just a few adjustments to handle the format until completely matured, and allowing external datasources such as `InfluxDB` and `Prometheus` natively.
 
-#### Timelion Output: Inside the beast
-Timelion speaks `seriesList` internally. This is the data structure our Watchers will received back:
+#### Timelion API: Inside the beast
+Timelion speaks `seriesList` internally, mostly used to render its results. We'll use the same series to trigger our alerts. To get a sense of what the Timelion API returns, check this `curl` example:
+
+```
+curl -XPOST \
+-H "Content-Type: application/json" \
+-H "Accept: application/json, text/plain, */*" \
+-H "kbn-xsrf: anything" -H "Connection: keep-alive" \
+localhost:5601/api/timelion/run \
+-d '{"sheet":[".es(*).label(all)"],"time":{"from":"now-15m","interval":"auto","mode":"quick","timezone":"Europe/Berlin","to":"now"}}'
+```
+
+This is the bare data structure our Timelion Watchers will receive back:
 ```
 {
         "type": "seriesList",
@@ -83,7 +94,7 @@ Timelion speaks `seriesList` internally. This is the data structure our Watchers
 ```
 
 #### Example Watcher
-Here's a reasonably complex Timelion Watcher for SENTINL to use as reference.
+Here's a reasonably simplex Timelion Watcher for SENTINL to use as reference.
 
 From the Top down:
 * Trigger: run this watcher every 5 minutes
