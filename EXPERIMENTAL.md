@@ -15,7 +15,7 @@ This section documents new and experimental features until included in the offic
 * [Wizard Editor](#sentinl-wizard)
 * [Timelion Watchers](#timelion-watchers)
 * [Kable Watchers](#kable-watchers)
-* [SQL Watchers](#sql-watchers)
+* [SQL Translator](#sql-translator)
 
 
 ------------
@@ -180,7 +180,7 @@ Link to Kable6: https://github.com/lmangani/kibana-kable
 
 ----------
 
-### SQL WATCHERS
+### SQL Translator
 Sentinl 6.2+ ships with a _very basic_ SQL query translator to Elastic DSL queries, with the following endpoints:
 
 * /api/sentinl/sql/translate
@@ -202,7 +202,46 @@ localhost:5601/api/sentinl/sql/translate \
 ```
 ##### Response
 ```json
-{"dsl_query":{"query":{"bool":{"must":[],"must_not":[],"filter":[{"range":{"shop_id":{"gte":{"type":"number","value":"5"},"lte":{"type":"number","value":"10"}}}}]}},"aggregations":{"id":{"terms":{"field":"id"},"aggregations":{"name":{"terms":{"field":"name"}}}}}}}
+{
+  "dsl_query": {
+    "query": {
+      "bool": {
+        "must": [],
+        "must_not": [],
+        "filter": [
+          {
+            "range": {
+              "shop_id": {
+                "gte": {
+                  "type": "number",
+                  "value": "5"
+                },
+                "lte": {
+                  "type": "number",
+                  "value": "10"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "aggregations": {
+      "id": {
+        "terms": {
+          "field": "id"
+        },
+        "aggregations": {
+          "name": {
+            "terms": {
+              "field": "name"
+            }
+          }
+        }
+      }
+    }
+  }
+}
 ```
 
 ###### ... to be continued
