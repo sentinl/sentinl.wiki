@@ -107,9 +107,9 @@ Execute it and play with the results! Feedback is incredibly useful to maximize 
 ------------
 
 ### SENTINL WIZARD
-The latest builds of SENTINL provide users with a Wizard to easily generate Alerts from timeseries:
+The latest builds of SENTINL provide users with a Wizard to easily generate Alerts from timeseries. For advanced users, business as usual!
 
-Initialize the Wizard to begin the process. 
+Initialize the New Wizard to begin the process from the `new` menu:
 
 ![image](https://user-images.githubusercontent.com/1423657/44280910-6e869100-a256-11e8-8c45-c56e53e8feba.png)
 
