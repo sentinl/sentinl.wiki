@@ -1,3 +1,5 @@
+![image](https://camo.githubusercontent.com/44ce03256400f1c096ab8e96a22e43508001939b/687474703a2f2f692e696d6775722e636f6d2f7334544b7062462e706e67)
+
 ## SENTINL Experiments
 This section documents new and experimental features until included in the official documentation.
 
@@ -44,6 +46,10 @@ As you select data and conditions, the preview chart will be populated to sugges
 Once you're happy with your rule, select one or more Actions to be executed:
 
 ![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
+
+The latest releases offer an _instant-template_ validation feature, allowing you to form `mustache` template against the results currently available to the wizard.
+
+![image](https://user-images.githubusercontent.com/1423657/44283400-9974e300-a25e-11e8-8ed9-8c3272cb6739.png)
 
 ... to be continued
 
