@@ -27,15 +27,17 @@ Initialize the New Wizard to begin the process from the `new` menu:
 
 ![image](https://user-images.githubusercontent.com/1423657/44280910-6e869100-a256-11e8-8c45-c56e53e8feba.png)
 
+##### Watcher Details
 Let's begin with the basic Watcher details:
 
-* naming your watcher (unique)
-* select the target index
+* choose a unique name for your watcher
+* select the target index _(auto-complete friendly!)_
 * select the frequency of execution
 
 ![image](https://user-images.githubusercontent.com/1423657/44281176-3469bf00-a257-11e8-9203-4326fe72a38f.png)
 
-Next we'll start forming our Match Condition:
+##### Match Condition
+Next we'll start forming our Match Condition to determine when the Watcher should take action:
 
 ![image](https://user-images.githubusercontent.com/1423657/44281270-83175900-a257-11e8-801c-2999f1c29c4b.png)
 
@@ -43,15 +45,17 @@ As you select data and conditions, the preview chart will be populated to sugges
 
 ![image](https://user-images.githubusercontent.com/1423657/44281332-be198c80-a257-11e8-87bf-b1f86d49b983.png)
 
-Once you're happy with your rule, select one or more Actions to be executed:
+##### Actions
+Once you're happy with your matching rules, select one or more Actions to be executed upon results:
 
 ![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
 
+###### Action Templates
 The latest releases offer an _instant-template_ validation feature, allowing you to form `mustache` template against the results currently available to the wizard.
 
 ![image](https://user-images.githubusercontent.com/1423657/44283400-9974e300-a25e-11e8-8ed9-8c3272cb6739.png)
 
-... to be continued
+###### ... to be continued
 
 
 ----------
@@ -149,7 +153,7 @@ Next: bring your own Timelion expressions and test some fancy scenarios!
 
 
 
-... to be continued
+###### ... to be continued
 
 
 ----------
