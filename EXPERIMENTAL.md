@@ -6,8 +6,8 @@ Experiments are only available on the latest 6.2+ builds and releases and cannot
 
 ### Index
 
-* [TIMELION WATCHERS][]
-* [SENTINL WIZARD][]
+* [Timelion](#timelion-watcher)
+* [Wizard Editor](#sentinl-wizard)
 
 ------------
 
