@@ -9,9 +9,9 @@ Experiments are only available on the latest 6.2+ builds and releases and cannot
 ### Experiments
 
 * [Wizard Editor](#sentinl-wizard)
-* [Timelion Watchers](#timelion-watcher)
-* [Kable Watchers](#kable-watcher)
-* [SQL Watchers](#sql-watcher)
+* [Timelion Watchers](#timelion-watchers)
+* [Kable Watchers](#kable-watchers)
+* [SQL Watchers](#sql-watchers)
 
 
 ------------
