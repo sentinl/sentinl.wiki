@@ -2,7 +2,9 @@
 This section documents new and experimental features until included in the official documentation.
 
 ##### Requirements
-Experiments are only available on the latest 6.2+ builds and releases and cannot be backported.
+* Experiments are only available on the latest 6.2+ builds and releases and cannot be backported.
+* Feedback is incredibly useful to maximize the potential of these features. Please be generous!
+
 
 ------------
 
@@ -137,7 +139,8 @@ From the Top down:
 Our Timelion watcher should be generated and ready for execution:
 ![image](https://user-images.githubusercontent.com/1423657/44280601-8873a400-a255-11e8-8bae-2aa7d4e59fed.png)
 
-Execute it and play with the results! Feedback is incredibly useful to maximize the potential of this feature.
+Next: bring your own Timelion expressions and test some fancy scenarios!
+
 
 
 ... to be continued
