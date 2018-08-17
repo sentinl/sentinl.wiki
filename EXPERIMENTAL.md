@@ -4,9 +4,12 @@ This section documents new and experimental features until included in the offic
 ##### Requirements
 Experiments are only available on the latest 6.2+ builds and releases and cannot be backported.
 
-* [Timelion Watchers](#timelion-watchers)
-* [Wizard Editor](#SENTINL-WIZARD)
+### Index
 
+* [TIMELION WATCHERS][]
+* [SENTINL WIZARD][]
+
+------------
 
 ### TIMELION WATCHERS
 Did you know you could use SENTINL to execute Timelion _(and Kable)_ queries to generate Alerts? That's right all of Timelion's math functions at your fingertips, with just a few adjustments to handle the format until mature.
