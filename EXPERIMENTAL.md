@@ -61,7 +61,7 @@ The latest releases offer an _instant-template_ validation feature, allowing you
 ----------
 
 ### TIMELION WATCHERS
-Did you know you could use SENTINL to execute Timelion _(and Kable)_ queries to generate Alerts? That's right all of Timelion's math functions at your fingertips, with just a few adjustments to handle the format until mature.
+Did you know you could use SENTINL to execute *Timelion* _(and Kable)_ queries to generate Alerts? That's right all of Timelion's math functions at your fingertips, with just a few adjustments to handle the format until mature.
 #### Timelion Output
 Timelion speaks `seriesList` internally. This is the data structure our Watchers will received back:
 ```
@@ -155,5 +155,17 @@ Next: bring your own Timelion expressions and test some fancy scenarios!
 
 ###### ... to be continued
 
+
+----------
+
+### KABLE WATCHERS
+
+###### ... to be continued
+
+----------
+
+### SQL WATCHERS
+
+###### ... to be continued
 
 ----------
