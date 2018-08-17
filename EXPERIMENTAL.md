@@ -178,7 +178,16 @@ Kable is a close cousin of Timelion and precursor of Canvas, offering an interes
 #### Example Watcher
 Kable's watcher can be tunneled through `Timelion` expressions using the custom function `.kable()`
 
-
+#### Curl Example
+To get a sense of what the Kable API returns, check this `curl` example:
+```
+curl -XPOST \
+-H "Content-Type: application/json" \
+-H "Accept: application/json, text/plain, */*" \
+-H "kbn-xsrf: anything" -H "Connection: keep-alive" \
+localhost:5601/api/timelion/run \
+-d '{"sheet":[".kable(expression='.index(_all).timeseries(field=@timestamp,interval=5m)')"],"time":{"from":"now-15m","interval":"auto","mode":"quick","timezone":"Europe/Berlin","to":"now"}}'
+```
 
 
 ###### ... to be continued
