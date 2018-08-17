@@ -4,7 +4,9 @@ This section documents new and experimental features until included in the offic
 ##### Requirements
 Experiments are only available on the latest 6.2+ builds and releases and cannot be backported.
 
-### Topics
+------------
+
+### Experiments
 
 * [Timelion](#timelion-watcher)
 * [Wizard Editor](#sentinl-wizard)
@@ -12,6 +14,34 @@ Experiments are only available on the latest 6.2+ builds and releases and cannot
 
 ------------
 
+### SENTINL WIZARD
+The latest builds of SENTINL provide users with a Wizard to easily generate Alerts from timeseries. For advanced users, business as usual!
+
+Initialize the New Wizard to begin the process from the `new` menu:
+
+![image](https://user-images.githubusercontent.com/1423657/44280910-6e869100-a256-11e8-8c45-c56e53e8feba.png)
+
+Let's begin with the basic Watcher details:
+
+* naming your watcher (unique)
+* select the target index
+* select the frequency of execution
+
+![image](https://user-images.githubusercontent.com/1423657/44281176-3469bf00-a257-11e8-9203-4326fe72a38f.png)
+
+Next we'll start forming our Match Condition:
+
+![image](https://user-images.githubusercontent.com/1423657/44281270-83175900-a257-11e8-801c-2999f1c29c4b.png)
+
+As you select data and conditions, the preview chart will be populated to suggest potential matches:
+
+![image](https://user-images.githubusercontent.com/1423657/44281332-be198c80-a257-11e8-87bf-b1f86d49b983.png)
+
+Once you're happy with your rule, select one or more Actions to be executed:
+
+![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
+
+----------
 
 ### TIMELION WATCHERS
 Did you know you could use SENTINL to execute Timelion _(and Kable)_ queries to generate Alerts? That's right all of Timelion's math functions at your fingertips, with just a few adjustments to handle the format until mature.
@@ -104,32 +134,5 @@ Our Timelion watcher should be generated and ready for execution:
 
 Execute it and play with the results! Feedback is incredibly useful to maximize the potential of this feature.
 
-------------
 
-### SENTINL WIZARD
-The latest builds of SENTINL provide users with a Wizard to easily generate Alerts from timeseries. For advanced users, business as usual!
-
-Initialize the New Wizard to begin the process from the `new` menu:
-
-![image](https://user-images.githubusercontent.com/1423657/44280910-6e869100-a256-11e8-8c45-c56e53e8feba.png)
-
-Let's begin with the basic Watcher details:
-
-* naming your watcher (unique)
-* select the target index
-* select the frequency of execution
-
-![image](https://user-images.githubusercontent.com/1423657/44281176-3469bf00-a257-11e8-9203-4326fe72a38f.png)
-
-Next we'll start forming our Match Condition:
-
-![image](https://user-images.githubusercontent.com/1423657/44281270-83175900-a257-11e8-801c-2999f1c29c4b.png)
-
-As you select data and conditions, the preview chart will be populated to suggest potential matches:
-
-![image](https://user-images.githubusercontent.com/1423657/44281332-be198c80-a257-11e8-87bf-b1f86d49b983.png)
-
-Once you're happy with your rule, select one or more Actions to be executed:
-
-![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
-
+----------
