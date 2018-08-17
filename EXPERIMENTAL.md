@@ -43,6 +43,9 @@ Once you're happy with your rule, select one or more Actions to be executed:
 
 ![image](https://user-images.githubusercontent.com/1423657/44281386-e608f000-a257-11e8-9c39-1b7895a69700.png)
 
+... to be continued
+
+
 ----------
 
 ### TIMELION WATCHERS
@@ -135,6 +138,9 @@ Our Timelion watcher should be generated and ready for execution:
 ![image](https://user-images.githubusercontent.com/1423657/44280601-8873a400-a255-11e8-8bae-2aa7d4e59fed.png)
 
 Execute it and play with the results! Feedback is incredibly useful to maximize the potential of this feature.
+
+
+... to be continued
 
 
 ----------
