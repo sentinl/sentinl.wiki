@@ -17,7 +17,7 @@ This section documents new and experimental features until included in the offic
 * [Timelion Watchers](#timelion-watchers)
 * [Kable Watchers](#kable-watchers)
 * [SQL Translator](#sql-translator)
-
+* [Error Messages](#error-messages)
 
 ------------
 
@@ -262,3 +262,8 @@ localhost:5601/api/sentinl/sql/translate \
 ###### ... to be continued
 
 ----------
+
+### ERROR MESSAGES
+
+Forgot to configure your Action integration? No problem - SENTINL will still run your alert and notify about errors:
+![image](https://user-images.githubusercontent.com/1423657/44297580-358d0180-a2d4-11e8-86c6-e5aea7a7cfb6.png)
