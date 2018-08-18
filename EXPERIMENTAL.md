@@ -4,8 +4,9 @@
 This section documents new and experimental features until included in the official documentation.
 
 ##### Requirements
-* Experiments are only available on the latest [6+ builds](https://github.com/sirensolutions/sentinl/releases/tag/tag-6.2.4) and releases and cannot be backported.
+* Install the latest [release](https://github.com/sirensolutions/sentinl/releases/tag/tag-6.2.4)
 * Feedback is incredibly useful to maximize the potential of these features. Please be generous!
+* New features cannot be backported to 5.x at this time, sorry!
 
 
 ------------
