@@ -3,7 +3,7 @@
 ## SENTINL _Experiments_
 This section documents new and experimental features until included in the official documentation.
 
-##### Requirements
+##### Get Started
 * Install the latest [release](https://github.com/sirensolutions/sentinl/releases/tag/tag-6.2.4)
 * Feedback is incredibly useful to maximize the potential of these features. Please be generous!
 * New features cannot be backported to 5.x at this time, sorry!
