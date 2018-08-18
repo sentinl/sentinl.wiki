@@ -265,5 +265,7 @@ localhost:5601/api/sentinl/sql/translate \
 
 ### ERROR MESSAGES
 
-Forgot to configure your Action integration? No problem - SENTINL will still run your alert and notify about errors:
+Forgot to configure your Action integration or made a script error? 
+No problem! SENTINL will still run your Watcher and notify about any errors:
+
 ![image](https://user-images.githubusercontent.com/1423657/44297580-358d0180-a2d4-11e8-86c6-e5aea7a7cfb6.png)
